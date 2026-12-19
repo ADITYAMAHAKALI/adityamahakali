@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import type { WeddingAudience, WeddingCopy } from "@/lib/wedding-config";
 import { MonogramBadge } from "./PichwaiMotifs";
+import SacredMandalaCanvas from "./SacredMandalaCanvas";
 import { playTempleChime } from "./WeddingMusicPlayer";
 
 const PRELOAD_IMAGES = [
@@ -124,11 +125,6 @@ export default function WeddingPreloader({
   const statusIdx = progress < 40 ? 0 : progress < 85 ? 1 : 2;
   const statusText = copy.preloaderStatus[statusIdx] || copy.preloaderStatus[0];
 
-  const outerRadius = 72;
-  const outerCirc = 2 * Math.PI * outerRadius;
-  const ringOffset = outerCirc * (1 - progress / 100);
-  const petalsLit = Math.ceil((progress / 100) * 12);
-
   return (
     <div
       role="dialog"
@@ -197,55 +193,11 @@ export default function WeddingPreloader({
           {copy.ganeshInvocation}
         </p>
 
-        {/* Unfolding 12-petal kesariya-gold lotus synced to real load progress */}
-        <div className="relative mb-7 flex h-44 w-44 items-center justify-center">
-          <svg
-            width="176"
-            height="176"
-            viewBox="0 0 176 176"
-            className="absolute inset-0"
-            aria-hidden="true"
-          >
-            <circle
-              cx="88"
-              cy="88"
-              r={outerRadius}
-              fill="rgba(75,14,7,0.52)"
-              stroke="rgba(242,210,122,0.28)"
-              strokeWidth="1"
-            />
-            <circle
-              cx="88"
-              cy="88"
-              r={outerRadius}
-              fill="none"
-              stroke="#f2d27a"
-              strokeWidth="1.75"
-              strokeLinecap="round"
-              strokeDasharray={outerCirc}
-              strokeDashoffset={ringOffset}
-              transform="rotate(-90 88 88)"
-              style={{ transition: "stroke-dashoffset 0.35s ease" }}
-            />
-            {Array.from({ length: 12 }).map((_, idx) => {
-              const angle = idx * 30;
-              const isLit = idx < petalsLit;
-              return (
-                <path
-                  key={idx}
-                  d="M88 30 C96 46, 95 62, 88 70 C81 62, 80 46, 88 30 Z"
-                  transform={`rotate(${angle} 88 88)`}
-                  fill={isLit ? "rgba(240,156,40,0.48)" : "rgba(242,210,122,0.06)"}
-                  stroke={isLit ? "#f2d27a" : "rgba(242,210,122,0.25)"}
-                  strokeWidth="0.95"
-                  style={{
-                    transition: "fill 0.45s ease, stroke 0.45s ease",
-                  }}
-                />
-              );
-            })}
-          </svg>
-
+        {/* Live generative sacred-geometry fractal mandala blooming behind AP seal */}
+        <div className="relative mb-5 flex h-56 w-56 sm:h-64 sm:w-64 items-center justify-center">
+          <div className="absolute inset-0">
+            <SacredMandalaCanvas mode="preloader" progress={progress / 100} />
+          </div>
           <div className="relative z-10">
             <MonogramBadge letters={copy.couple.monogram} size={68} variant="gold" />
           </div>

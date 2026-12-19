@@ -18,6 +18,8 @@ import {
   MorpankhDivider,
 } from "./PichwaiMotifs";
 import WeddingPreloader from "./WeddingPreloader";
+import SacredMandalaCanvas from "./SacredMandalaCanvas";
+import SacredMandalaShowcase from "./SacredMandalaShowcase";
 import WeddingMusicPlayer, {
   playTempleChime,
   type WeddingMusicHandle,
@@ -120,6 +122,12 @@ export default function WeddingInvitation({
   const countdown = useCountdown(copy.countdownTargetISO);
 
   const { scrollYProgress: pageProgress } = useScroll();
+
+  // Scroll progress value for celestial mandala chakra behind Itinerary
+  const [chakraProgress, setChakraProgress] = useState(0);
+  useEffect(() => {
+    return pageProgress.on("change", (v) => setChakraProgress(v));
+  }, [pageProgress]);
 
   const heroRef = useRef<HTMLElement>(null);
   const { scrollYProgress: heroScroll } = useScroll({
@@ -496,6 +504,11 @@ export default function WeddingInvitation({
       </section>
 
       {/* ============================================================
+          INTERACTIVE SACRED GEOMETRY — ETERNAL MANDALA
+          ============================================================ */}
+      <SacredMandalaShowcase locale={locale} />
+
+      {/* ============================================================
           ACT 4 — THE 48 KM SAFFRON ROAD (Nathdwara ↔ Udaipur)
           ============================================================ */}
       <section
@@ -602,8 +615,15 @@ export default function WeddingInvitation({
       {/* ============================================================
           ACT 5 — MONUMENTAL EDITORIAL ITINERARY (Pinned Numerals)
           ============================================================ */}
-      <section id="prog" className="relative px-5 py-20 sm:py-28 scroll-mt-10">
-        <div className="mx-auto max-w-5xl">
+      <section id="prog" className="relative overflow-x-clip px-5 py-20 sm:py-28 scroll-mt-10">
+        {/* Giant faint scroll-linked celestial temple chakra watermark */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none sticky top-[12vh] -mb-[76vmin] mx-auto h-[76vmin] w-[76vmin] z-0 opacity-90"
+        >
+          <SacredMandalaCanvas mode="scroll" progress={chakraProgress} />
+        </div>
+        <div className="relative z-10 mx-auto max-w-5xl">
           <motion.div {...REVEAL} className="text-center mb-16 sm:mb-20">
             <p className="w-sc text-[11px] sm:text-xs text-[#c2490a] font-medium mb-2">
               {audience === "internal"
