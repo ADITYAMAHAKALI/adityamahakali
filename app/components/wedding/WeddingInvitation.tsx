@@ -14,12 +14,19 @@ import {
   DiyaRow,
   EventIcon,
   LotusCorner,
-  MonogramBadge,
   MorpankhDivider,
 } from "./PichwaiMotifs";
 import WeddingPreloader from "./WeddingPreloader";
 import SacredMandalaCanvas from "./SacredMandalaCanvas";
 import SacredMandalaShowcase from "./SacredMandalaShowcase";
+import ReceptionFireworksCanvas, {
+  type FireworksHandle,
+} from "./ReceptionFireworksCanvas";
+import {
+  FractalCornerVine,
+  FractalRibbonDivider,
+  FractalSideFrieze,
+} from "./FractalDecor";
 import WeddingMusicPlayer, {
   playTempleChime,
   type WeddingMusicHandle,
@@ -49,7 +56,23 @@ interface LitDiya {
   id: number;
   left: number;
   drift: string;
+  toast: string;
 }
+
+const BLESSINGS_EN = [
+  "Shubh Ashirwad ✦",
+  "Sada Khush Raho ✦",
+  "Eternal Togetherness ✦",
+  "Akhand Saubhagya ✦",
+  "Blessings & Joy ✦",
+];
+const BLESSINGS_HI = [
+  "शुभ आशीर्वाद ✦",
+  "सदा खुश रहो ✦",
+  "अखण्ड सौभाग्य ✦",
+  "मंगल कामनाएँ ✦",
+  "चिरंजीवी भव ✦",
+];
 
 function useCountdown(targetISO: string) {
   const targetMs = useMemo(() => new Date(targetISO).getTime(), [targetISO]);
@@ -94,8 +117,10 @@ export default function WeddingInvitation({
   const [copied, setCopied] = useState(false);
   const [litDiyas, setLitDiyas] = useState<LitDiya[]>([]);
   const [diyaTotal, setDiyaTotal] = useState(11);
+  const [sfxEnabled, setSfxEnabled] = useState(true);
   const [pageUrl, setPageUrl] = useState("");
   const musicRef = useRef<WeddingMusicHandle>(null);
+  const fireworksRef = useRef<FireworksHandle>(null);
 
   useEffect(() => {
     setPageUrl(window.location.href);
@@ -190,15 +215,23 @@ export default function WeddingInvitation({
   }, [showPreloader]);
 
   const handleLightDiya = () => {
-    playTempleChime(783.99);
+    if (sfxEnabled) playTempleChime(783.99);
     const id = Date.now() + Math.random();
     const left = 18 + Math.random() * 64;
     const drift = `${Math.round((Math.random() - 0.5) * 60)}px`;
-    setLitDiyas((prev) => [...prev.slice(-10), { id, left, drift }]);
+    const list = locale === "hi" ? BLESSINGS_HI : BLESSINGS_EN;
+    const toast = list[Math.floor(Math.random() * list.length)];
+    setLitDiyas((prev) => [...prev.slice(-10), { id, left, drift, toast }]);
     setDiyaTotal((n) => n + 1);
+    // Grand infinite-budget celebration: 2 rockets + twin anar sparkler fountains!
+    fireworksRef.current?.launchSalvo(2, true);
     window.setTimeout(() => {
       setLitDiyas((prev) => prev.filter((d) => d.id !== id));
     }, 6000);
+  };
+
+  const handleGrandFireworks = () => {
+    fireworksRef.current?.launchSalvo(5, true);
   };
 
   const handleCopyLink = async () => {
@@ -415,6 +448,9 @@ export default function WeddingInvitation({
         </motion.div>
       </header>
 
+      {/* Flowing non-circular L-system fractal divider */}
+      <FractalRibbonDivider className="bg-[#fdf6ec]" />
+
       {/* ============================================================
           ACT 3 — EDITORIAL BLESSING SPREAD (Real Card Families)
           ============================================================ */}
@@ -480,22 +516,22 @@ export default function WeddingInvitation({
 
             <motion.div
               style={{ y: portraitY }}
-              className="lg:col-span-5 flex justify-center"
+              className="lg:col-span-5 flex flex-col items-center"
             >
-              <div className="relative w-full max-w-sm">
-                <div className="w-heirloom-card p-3 sm:p-4 rounded-t-[200px] rounded-b-sm">
-                  <div className="overflow-hidden rounded-t-[188px] rounded-b-sm border border-[#c4922a]/40 bg-[#fdf6ec]">
-                    <img
-                      src="/wedding/couple-portrait.jpg"
-                      alt="Watercolor portrait of Aditya and Pragati"
-                      className="aspect-square w-full object-cover"
-                    />
-                  </div>
-                  <div className="pt-4 pb-2 text-center">
-                    <p className="w-sc text-[11px] text-[#c2490a]">
-                      {copy.blessing.datePrefix} {copy.weddingDateDisplay}
-                    </p>
-                  </div>
+              <div className="relative w-full max-w-[330px] sm:max-w-[370px] flex flex-col items-center">
+                <div className="relative w-full flex justify-center">
+                  <FractalCornerVine position="tl" className="opacity-45" />
+                  <FractalCornerVine position="tr" className="opacity-45" />
+                  <img
+                    src="/wedding/couple-standing.webp"
+                    alt="Aditya and Pragati"
+                    className="relative z-10 w-full h-auto object-contain drop-shadow-[0_18px_36px_rgba(92,9,20,0.22)]"
+                  />
+                </div>
+                <div className="mt-3 rounded-full border border-[#c4922a]/45 bg-[#fffcf7]/92 px-5 py-1.5 shadow-sm">
+                  <p className="w-sc text-[11px] font-medium text-[#c2490a]">
+                    {copy.blessing.datePrefix} {copy.weddingDateDisplay}
+                  </p>
                 </div>
               </div>
             </motion.div>
@@ -612,10 +648,16 @@ export default function WeddingInvitation({
         </div>
       </section>
 
+      {/* Flowing non-circular golden fractal transition */}
+      <FractalRibbonDivider className="bg-[#fdf6ec]" />
+
       {/* ============================================================
           ACT 5 — MONUMENTAL EDITORIAL ITINERARY (Pinned Numerals)
           ============================================================ */}
       <section id="prog" className="relative overflow-x-clip px-5 py-20 sm:py-28 scroll-mt-10">
+        {/* Non-circular vertical fractal margin friezes (wide screens) */}
+        <FractalSideFrieze side="left" />
+        <FractalSideFrieze side="right" />
         {/* Giant faint scroll-linked celestial temple chakra watermark */}
         <div
           aria-hidden="true"
@@ -778,7 +820,7 @@ export default function WeddingInvitation({
       <section
         id="venue"
         ref={nightRef}
-        className="relative min-h-[82svh] overflow-hidden flex items-center justify-center px-5 py-24 scroll-mt-10 bg-[#2a0706] text-[#fdf6ec]"
+        className="relative min-h-[86svh] overflow-hidden flex items-center justify-center px-5 py-24 scroll-mt-10 bg-[#2a0706] text-[#fdf6ec]"
       >
         <motion.div
           style={{ y: nightBgY }}
@@ -786,17 +828,24 @@ export default function WeddingInvitation({
           aria-hidden="true"
         >
           <img
-            src="/wedding/reception-courtyard.jpg"
+            src="/wedding/shaadi-mandap.jpg"
             alt=""
-            className="h-[118%] w-full object-cover object-center opacity-80"
+            className="h-[118%] w-full object-cover object-center opacity-90"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#2a0706]/82 via-[#4a1008]/36 to-[#2a0706]/92" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#260506]/82 via-[#3a0907]/38 to-[#220405]/88" />
         </motion.div>
+
+        {/* Scroll-triggered physics fireworks, anar fountains, sky lanterns & SFX */}
+        <ReceptionFireworksCanvas ref={fireworksRef} soundEnabled={sfxEnabled} />
+
+        {/* Organic golden fractal corner vines */}
+        <FractalCornerVine position="tl" dark className="z-10 opacity-45" />
+        <FractalCornerVine position="tr" dark className="z-10 opacity-45" />
 
         {litDiyas.map((d) => (
           <div
             key={d.id}
-            className="w-floating-diya z-20"
+            className="w-floating-diya z-20 flex flex-col items-center gap-1"
             style={
               {
                 left: `${d.left}%`,
@@ -805,8 +854,11 @@ export default function WeddingInvitation({
             }
             aria-hidden="true"
           >
-            <svg width="26" height="32" viewBox="0 0 26 32" fill="none">
-              <circle cx="13" cy="11" r="10" fill="#f2d27a" fillOpacity="0.28" />
+            <span className="whitespace-nowrap rounded-full border border-[#f2d27a]/40 bg-[#2a0706]/75 px-2.5 py-0.5 text-[11px] font-medium text-[#ffe699] backdrop-blur-xs">
+              {d.toast}
+            </span>
+            <svg width="28" height="34" viewBox="0 0 26 32" fill="none">
+              <circle cx="13" cy="11" r="10" fill="#f2d27a" fillOpacity="0.34" />
               <path
                 d="M13 3 C16 8, 17 12, 13 17 C9 12, 10 8, 13 3 Z"
                 fill="#ffd36a"
@@ -843,16 +895,42 @@ export default function WeddingInvitation({
             {copy.venue.address}
           </p>
 
-          <div className="mt-9 flex flex-col items-center gap-2">
-            <button
-              type="button"
-              onClick={handleLightDiya}
-              className="w-sc w-seal-pulse inline-flex items-center gap-2.5 rounded-full border border-[#f2d27a] bg-[#c2490a]/90 px-8 py-3.5 text-[11px] text-[#fdf6ec] backdrop-blur-sm transition hover:bg-[#f2d27a] hover:text-[#340b08] active:scale-95"
-            >
-              <span aria-hidden="true">✦</span>
-              <span>{copy.venue.lightDiyaLabel}</span>
-            </button>
-            <p className="text-xs italic text-[#f2d27a]/85">
+          <div className="mt-9 flex flex-col items-center gap-3">
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={handleLightDiya}
+                className="w-sc w-seal-pulse inline-flex items-center gap-2.5 rounded-full border border-[#f2d27a] bg-[#c2490a]/92 px-7 py-3.5 text-[11px] font-medium text-[#fdf6ec] backdrop-blur-sm transition hover:bg-[#f2d27a] hover:text-[#340b08] active:scale-95"
+              >
+                <span aria-hidden="true">🪔</span>
+                <span>{copy.venue.lightDiyaLabel}</span>
+              </button>
+              <button
+                type="button"
+                onClick={handleGrandFireworks}
+                className="w-sc inline-flex items-center gap-2 rounded-full border border-[#ffe699]/80 bg-[#5c0914]/90 px-6 py-3.5 text-[11px] font-medium text-[#ffe699] backdrop-blur-sm transition hover:bg-[#ffe699] hover:text-[#340b08] active:scale-95"
+              >
+                <span aria-hidden="true">✦</span>
+                <span>{locale === "hi" ? "आतिशबाज़ी" : "Fireworks"}</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setSfxEnabled((s) => !s)}
+                aria-pressed={sfxEnabled}
+                className="w-sc inline-flex items-center gap-1.5 rounded-full border border-[#f2d27a]/55 bg-[#2a0706]/80 px-4 py-3.5 text-[11px] font-medium text-[#f2d27a] backdrop-blur-sm transition hover:border-[#ffe699]"
+              >
+                <span>
+                  {sfxEnabled
+                    ? locale === "hi"
+                      ? "ध्वनि: चालू"
+                      : "SFX: On"
+                    : locale === "hi"
+                      ? "ध्वनि: बंद"
+                      : "SFX: Off"}
+                </span>
+              </button>
+            </div>
+            <p className="text-sm italic text-[#f2d27a]/90">
               {copy.venue.diyaHint} · {diyaTotal} {copy.venue.diyaCountLabel}
             </p>
           </div>
@@ -938,6 +1016,27 @@ export default function WeddingInvitation({
           </div>
         </motion.div>
       </section>
+
+      {/* Flowing golden fractal transition & Romantic Seated Couple Finale */}
+      <FractalRibbonDivider className="bg-[#fdf6ec]" />
+
+      <div className="px-5 pb-10 flex flex-col items-center">
+        <motion.div
+          {...REVEAL}
+          className="relative max-w-[340px] sm:max-w-[400px] w-full flex flex-col items-center"
+        >
+          <img
+            src="/wedding/couple-seated.webp"
+            alt="Aditya and Pragati together"
+            loading="lazy"
+            className="w-full h-auto object-contain drop-shadow-[0_18px_36px_rgba(92,9,20,0.22)]"
+          />
+          <p className="w-editorial mt-4 text-2xl sm:text-3xl text-[#5c0914] text-center">
+            {c.groomFirst} <span className="text-[#c2490a]">{copy.wedsLabel}</span>{" "}
+            {c.brideFirst}
+          </p>
+        </motion.div>
+      </div>
 
       <section id="contact" className="px-5 pb-16 scroll-mt-10">
         <motion.div {...REVEAL} className="mx-auto max-w-4xl text-center">
@@ -1041,7 +1140,12 @@ export default function WeddingInvitation({
           {copy.family.footerAddress}
         </p>
         <div className="flex justify-center">
-          <MonogramBadge letters={c.monogram} size={58} variant="maroon" />
+          <img
+            src="/wedding/ap-crest.webp"
+            alt="AP Monogram"
+            loading="lazy"
+            className="h-24 w-24 object-contain drop-shadow-[0_6px_16px_rgba(194,73,10,0.28)]"
+          />
         </div>
       </footer>
 

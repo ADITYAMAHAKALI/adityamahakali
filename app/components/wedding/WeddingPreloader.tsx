@@ -2,16 +2,17 @@
 
 import React, { useEffect, useState } from "react";
 import type { WeddingAudience, WeddingCopy } from "@/lib/wedding-config";
-import { MonogramBadge } from "./PichwaiMotifs";
 import SacredMandalaCanvas from "./SacredMandalaCanvas";
 import { playTempleChime } from "./WeddingMusicPlayer";
 
 const PRELOAD_IMAGES = [
   "/wedding/bhagwa-door.jpg",
   "/wedding/hero-bhagwa.jpg",
-  "/wedding/couple-portrait.jpg",
+  "/wedding/ap-crest.webp",
+  "/wedding/couple-standing.webp",
+  "/wedding/couple-seated.webp",
   "/wedding/story-bhagwa.jpg",
-  "/wedding/reception-courtyard.jpg",
+  "/wedding/shaadi-mandap.jpg",
 ];
 
 const MOTES = [
@@ -199,7 +200,11 @@ export default function WeddingPreloader({
             <SacredMandalaCanvas mode="preloader" progress={progress / 100} />
           </div>
           <div className="relative z-10">
-            <MonogramBadge letters={copy.couple.monogram} size={68} variant="gold" />
+            <img
+              src="/wedding/ap-crest.webp"
+              alt="AP Monogram"
+              className="h-24 w-24 sm:h-28 sm:w-28 object-contain drop-shadow-[0_4px_18px_rgba(242,210,122,0.55)]"
+            />
           </div>
         </div>
 

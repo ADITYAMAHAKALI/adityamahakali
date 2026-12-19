@@ -1,13 +1,36 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import SacredMandalaCanvas, { type MandalaPreset } from "./SacredMandalaCanvas";
+import { FractalCornerVine } from "./FractalDecor";
 import { playTempleChime } from "./WeddingMusicPlayer";
 
 export default function SacredMandalaShowcase({ locale }: { locale: "en" | "hi" }) {
   const [preset, setPreset] = useState<MandalaPreset>("surya");
   const [pulseKey, setPulseKey] = useState(0);
+  const sectionRef = useRef<HTMLElement>(null);
+
+  // Fire a gentle golden harmonic pulse whenever the guest scrolls over the mandala
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+    let lastPulse = 0;
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          const now = performance.now();
+          if (now - lastPulse > 1400) {
+            lastPulse = now;
+            setPulseKey((k) => k + 1);
+          }
+        }
+      },
+      { threshold: 0.42 },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   const presets: { id: MandalaPreset; labelEn: string; labelHi: string; fold: string }[] = [
     { id: "surya", labelEn: "Surya", labelHi: "सूर्य", fold: "16" },
@@ -23,6 +46,7 @@ export default function SacredMandalaShowcase({ locale }: { locale: "en" | "hi" 
   return (
     <section
       id="mandala"
+      ref={sectionRef}
       className="relative overflow-hidden py-20 sm:py-28 px-5 bg-[#240605] text-[#fdf6ec]"
       style={{
         backgroundImage:
@@ -38,6 +62,11 @@ export default function SacredMandalaShowcase({ locale }: { locale: "en" | "hi" 
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[#f2d27a]/65 to-transparent"
       />
+      {/* Organic non-circular recursive golden vine corners */}
+      <FractalCornerVine position="tl" dark />
+      <FractalCornerVine position="tr" dark />
+      <FractalCornerVine position="bl" dark />
+      <FractalCornerVine position="br" dark />
 
       <div className="relative z-10 mx-auto max-w-4xl text-center">
         <motion.div
@@ -68,14 +97,16 @@ export default function SacredMandalaShowcase({ locale }: { locale: "en" | "hi" 
             preset={preset}
             pulseKey={pulseKey}
           />
-          {/* Subtle center AP watermark */}
+          {/* Real sculpted gold AP monogram crest centered in the live fractal mandala */}
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 flex items-center justify-center"
           >
-            <span className="w-sc text-xs sm:text-sm text-[#fff2bd]/70 drop-shadow-[0_0_12px_rgba(242,210,122,0.8)]">
-              AP
-            </span>
+            <img
+              src="/wedding/ap-crest.webp"
+              alt=""
+              className="h-24 w-24 sm:h-28 sm:w-28 object-contain opacity-95 drop-shadow-[0_0_22px_rgba(242,210,122,0.55)]"
+            />
           </div>
         </div>
 
