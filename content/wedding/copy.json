@@ -1,0 +1,428 @@
+{
+  "locale": "en",
+  "musicUrl": "/wedding/rajasthani_instrumental.m4a",
+  "ganeshInvocation": "॥ श्री गणेशाय नमः ॥",
+  "topInvocations": [
+    "॥ श्री गोराजी बावजी नमः ॥",
+    "॥ श्री क्षेत्रपाल बावजी नमः ॥",
+    "॥ श्री गोत्रज माताजी ॥",
+    "॥ श्री बालाजी महाराज ॥"
+  ],
+  "shloka": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभः ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+  "preloaderStatus": [
+    "Preparing the wedding invitation…",
+    "Setting sacred typography…",
+    "Welcoming you to Nathdwara…"
+  ],
+  "openInvitationLabel": "Open Invitation",
+  "subtitle": "Nathdwara · Udaipur",
+  "padharoSubtitle": "Padharo Sa · Family Edition",
+  "dateRange": "19 – 26 January 2027",
+  "weddingDateDisplay": "Sunday, 24th January 2027",
+  "countdownTargetISO": "2027-01-24T13:00:00+05:30",
+  "countdownLabel": "Until Panigrahan Sanskar",
+  "locationShort": "Ashish Vatika, Udaipur · Shree Vallabh Resort, Nathdwara",
+  "scrollCue": "Scroll to begin the journey",
+  "wedsLabel": "sang",
+  "nav": {
+    "story": "Story",
+    "programme": "Events",
+    "venue": "Venue",
+    "travel": "Travel",
+    "contact": "Family"
+  },
+  "couple": {
+    "groomFirst": "Aditya",
+    "groomFull": "Chi. Aditya Mahakali",
+    "groomCity": "Nathdwara",
+    "groomRelation": "S/o Smt. Urmiladevi & Shri Umashankar Mahakali",
+    "groomNote": "Grand S/o Late Shri Ramchandraji & Smt. Mohinidevi Mahakali",
+    "brideFirst": "Pragati",
+    "brideFull": "Sau. Kan. Pragati Paliwal",
+    "brideCity": "Udaipur",
+    "brideRelation": "D/o Smt. Santoshdevi & Shri Pankajji Paliwal",
+    "brideNote": "From the City of Lakes, Udaipur",
+    "monogram": "AP"
+  },
+  "blessing": {
+    "eyebrow": "Shubh Vivah",
+    "intro": "With the divine grace of our elders & family deities",
+    "hostsHeading": "Late Shri Ramchandraji & Smt. Mohinidevi Mahakali",
+    "body": "cordially invite you and your family to grace the auspicious wedding ceremony (Parinayotsav) of their beloved grandson",
+    "datePrefix": "on",
+    "familyEditionNote": "Complete family edition with all ceremonies from 19th to 26th January 2027."
+  },
+  "story": {
+    "eyebrow": "48 KM · One Mewar Road",
+    "heading": "Nathdwara to Udaipur",
+    "subtitle": "Two Mewar families united across the golden Aravalli hills.",
+    "stops": [
+      {
+        "km": "00 KM",
+        "title": "Nathdwara",
+        "place": "Mahakali Bhavan · Rampura",
+        "text": "Sacred rituals begin at home in Rampura, Nathdwara, with Kshetrapal Pujan (19 Jan), Ganpati Sthapana & Mataji Pujan (22 Jan), Haldi & Kalash (23 Jan)."
+      },
+      {
+        "km": "24 KM",
+        "title": "The Baraat Road",
+        "place": "24 Jan · Departure 8:00 AM",
+        "text": "Following Bind Chauk (Var Nikasi) at 6:00 AM, the joyous Baraat departs via NH-58 for the Paliwal family residence in Udaipur."
+      },
+      {
+        "km": "48 KM",
+        "title": "Udaipur",
+        "place": "Ashish Vatika · 24 Jan, 1:00 PM",
+        "text": "Seven sacred vows — Panigrahan Sanskar — on Sunday, 24th January 2027 at 1:00 PM in Ashish Vatika, Udaipur."
+      },
+      {
+        "km": "HOME",
+        "title": "Back to Nathdwara",
+        "place": "25 & 26 Jan · Shree Vallabh Resort",
+        "text": "Mahila Sangeet on Monday 25th (6:00 PM), Ganga Mataji Kalash on Tuesday 26th (10:00 AM), and Reception & Dinner from dusk into the night."
+      }
+    ]
+  },
+  "programme": {
+    "eyebrowAll": "Shubh Belaein · Wedding Events",
+    "eyebrowInternal": "Shubh Belaein · Complete Schedule",
+    "heading": "The Itinerary",
+    "dressCodeLabel": "Palette",
+    "saveTheDatesLabel": "Save the Dates"
+  },
+  "venue": {
+    "eyebrow": "Ashirwad Samaroh & Preetibhoj · Nathdwara",
+    "heading": "Reception & Dinner",
+    "receptionTime": "Tuesday, 26th January 2027 · Dusk till Late Night",
+    "receptionSpot": "Shree Vallabh Resort",
+    "address": "120 Feet Road, Shree Nathdwara, Distt. Rajsamand, Rajasthan",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+    "directionsLabel": "Get Directions",
+    "calendarLabel": "Add to Calendar",
+    "lightDiyaLabel": "Light a Diya",
+    "diyaHint": "Offer a warm blessing in the courtyard",
+    "diyaCountLabel": "diyas lit with blessings",
+    "saveTheDateUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aditya+%26+Pragati+Shubh+Vivah&dates=20270124T073000Z/20270126T180000Z&details=Panigrahan+Sanskar+on+24+Jan+(1:00+PM,+Ashish+Vatika,+Udaipur)+and+Reception+on+26+Jan+(Shree+Vallabh+Resort,+120+Feet+Road,+Nathdwara).&location=Nathdwara+%26+Udaipur,+Rajasthan",
+    "receptionCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aditya+%26+Pragati+%E2%80%94+Reception+(Nathdwara)&dates=20270126T130000Z/20270126T180000Z&details=Ashirwad+Samaroh+%26+Preetibhoj+at+Shree+Vallabh+Resort,+120+Feet+Road,+Nathdwara.&location=Shree+Vallabh+Resort,+120+Feet+Road,+Nathdwara"
+  },
+  "travel": {
+    "eyebrow": "Concierge Guide",
+    "heading": "Getting There",
+    "openMapsLabel": "Open Venue in Maps",
+    "items": [
+      {
+        "id": "nathdwara-udaipur",
+        "mode": "Intercity",
+        "title": "Udaipur ↔ Nathdwara",
+        "subtitle": "By road · About 1 hour (48 km)",
+        "detail": "Direct smooth highway via NH-58 connecting Ashish Vatika, Udaipur with Shree Vallabh Resort, Nathdwara."
+      },
+      {
+        "id": "air",
+        "mode": "By Air",
+        "title": "Maharana Pratap Airport",
+        "subtitle": "UDR · 30 min Udaipur / 1 hr Nathdwara",
+        "detail": "Direct flights from Delhi, Mumbai, Bengaluru, Hyderabad, Ahmedabad & Jaipur."
+      },
+      {
+        "id": "train",
+        "mode": "By Train",
+        "title": "Udaipur City / Mavli Jn.",
+        "subtitle": "Cabs available 24×7",
+        "detail": "Well connected by overnight express trains from major Indian cities."
+      },
+      {
+        "id": "weather",
+        "mode": "Weather",
+        "title": "Crisp Mewar Winter",
+        "subtitle": "Days ~24°C · Evenings ~8°C",
+        "detail": "Warm golden sunshine by day, cool nights—please carry a shawl or bandhgala jacket."
+      }
+    ]
+  },
+  "family": {
+    "eyebrow": "Presak · From",
+    "heading": "Bhagwatilal & Umashankar Mahakali",
+    "subtitle": "“Mahakali Bhavan”, Rampura, Nathdwara, Distt. Rajsamand · Your gracious presence and blessings mean everything to us.",
+    "shareWhatsappLabel": "Share on WhatsApp",
+    "copyLinkLabel": "Copy Invite Link",
+    "copiedLabel": "Link Copied",
+    "baraatNote": "Baraat departs on Sunday, 24th January 2027 at 8:00 AM for the residence of Shri Neerajji, Shri Pankajji & Shri Manishji Paliwal, Udaipur.",
+    "balQuote": "मांणे मामा रे ब्याव में जरूर जरूर पधारजो सा -",
+    "balQuoteNames": "Monishka, Yuvan",
+    "sisterNote": "Most welcome in my Brother's Marriage: Shweta & Manish Joshi",
+    "specialRequest": "All Members of the Mahakali Family",
+    "maternals": "Maternal Family: Purohit Family, Kankroli",
+    "footerFrom": "Mahakali Family",
+    "footerAddress": "“Mahakali Bhavan”, Rampura, Nathdwara, Distt. Rajsamand (Raj.)",
+    "groups": [
+      {
+        "title": "Vinit",
+        "members": "Urmila – Umashankar Mahakali"
+      },
+      {
+        "title": "Vishesh Agrah",
+        "members": "Smt. Sushiladevi – Bhagwatilalji · Smt. Durgadevi – Shashikantji · Smt. Urmiladevi – Umashankar · Smt. Kirandevi – Narendraji · Smt. Kalpanadevi – Lokeshji"
+      },
+      {
+        "title": "Nanihal Paksh",
+        "members": "Shriman Nandlalji, Ch. Mahendraji, Raghuveerji, Kamleshji, Harishji, Bh. Trilok & all Purohit Family, Kankroli"
+      },
+      {
+        "title": "Swagatotsuk",
+        "members": "Premlata – Kaushalji · Kirti – Vijayji · Shweta – Manishji · Khushbu – Dipeshji · Janhvi"
+      },
+      {
+        "title": "Uttarakankshi",
+        "members": "Smt. Kusum – Pradeepji · Smt. Neelam – Prakashji · Smt. Vinita – Kamleshji · Smt. Komal – Jayeshji"
+      },
+      {
+        "title": "Vishesh Anurodh",
+        "members": "Smt. Pushpa – Radheshyamji · Smt. Bhagwanti – Late Udaylalji · Smt. Chanda – Late Kanhaiyalalji · Smt. Kusum Paliwal"
+      },
+      {
+        "title": "Vishesh Pratiksha",
+        "members": "Jayshree – Manishji · Durga – Chetanji · Diya – Bharatji · Nisha – Tusharji · Chanda – Kailashji · Gayatri – Pawanji"
+      },
+      {
+        "title": "Kripakankshi",
+        "members": "Harshit, Bhavya, Navya, Vihaan, Parth"
+      },
+      {
+        "title": "Bal Manuhar",
+        "members": "Yashwin, Harshad, Navya, Pragya, Dimpy, Diya, Pavitra, Shaurya, Haraf, Monishka, Dhananjay, Paridhi, Bhuvan, Garvit, Yuvan, Nandini, Krishiv"
+      },
+      {
+        "title": "Darshanabhilashi",
+        "members": "Balmukundji, Dineshji, Girirajji, Ch. Deepak, Ravindra, Kapil, Kailash, Harish, Kaushal, Bh. Yash, Yuvraj, Yatharth, Nihal, Riyaan, Tavish, Garv & entire Mahakali Family"
+      }
+    ]
+  },
+  "contacts": [
+    { "name": "Family Contact 1", "phone": "99295 28629", "tel": "+919929528629" },
+    { "name": "Family Contact 2", "phone": "99508 20327", "tel": "+919950820327" }
+  ],
+  "days": [
+    {
+      "id": "day-19",
+      "numeral": "19",
+      "month": "Jan",
+      "label": "Tuesday, 19th January",
+      "city": "Nathdwara",
+      "dateISO": "2027-01-19",
+      "note": "Auspicious beginning"
+    },
+    {
+      "id": "day-22",
+      "numeral": "22",
+      "month": "Jan",
+      "label": "Friday, 22nd January",
+      "city": "Nathdwara",
+      "dateISO": "2027-01-22",
+      "note": "Sacred invocations"
+    },
+    {
+      "id": "day-23",
+      "numeral": "23",
+      "month": "Jan",
+      "label": "Saturday, 23rd January",
+      "city": "Nathdwara",
+      "dateISO": "2027-01-23",
+      "note": "Haldi & Kalash ceremonies"
+    },
+    {
+      "id": "day-24",
+      "numeral": "24",
+      "month": "Jan",
+      "label": "Sunday, 24th January",
+      "city": "Nathdwara → Udaipur",
+      "dateISO": "2027-01-24",
+      "note": "Shubh Vivah · Panigrahan Sanskar"
+    },
+    {
+      "id": "day-25",
+      "numeral": "25",
+      "month": "Jan",
+      "label": "Monday, 25th January",
+      "city": "Nathdwara",
+      "dateISO": "2027-01-25",
+      "note": "Mahila Sangeet"
+    },
+    {
+      "id": "day-26",
+      "numeral": "26",
+      "month": "Jan",
+      "label": "Tuesday, 26th January",
+      "city": "Nathdwara",
+      "dateISO": "2027-01-26",
+      "note": "Ganga Kalash & Reception"
+    }
+  ],
+  "events": [
+    {
+      "id": "kshetrapal-pujan",
+      "dayId": "day-19",
+      "time": "Morning (Pratah Vela)",
+      "category": "SACRED",
+      "title": "Kshetrapal Pujan",
+      "city": "Nathdwara",
+      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "Seeking divine protection and auspicious blessings as the wedding rituals commence.",
+      "dressCode": "Traditional saffron or ivory",
+      "dressSwatches": ["#C2490A", "#F2D27A", "#FDF6EC"],
+      "icon": "havan",
+      "visibility": "internal"
+    },
+    {
+      "id": "ganpati-sthapana",
+      "dayId": "day-22",
+      "time": "8:42 AM",
+      "category": "SACRED",
+      "title": "Ganpati Sthapana",
+      "city": "Nathdwara",
+      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "Invoking Lord Ganesha's auspicious grace over every upcoming ceremony.",
+      "dressCode": "Kesariya, red or festive ethnic",
+      "dressSwatches": ["#DE6818", "#7C141F", "#F2D27A"],
+      "icon": "ganesha",
+      "visibility": "internal"
+    },
+    {
+      "id": "mataji-pujan",
+      "dayId": "day-22",
+      "time": "9:15 AM",
+      "category": "SACRED",
+      "title": "Mataji Pujan",
+      "city": "Nathdwara",
+      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "Sacred prayers offered to the family deity with devotion and warmth.",
+      "dressCode": "Traditional red or gold",
+      "dressSwatches": ["#8C181E", "#C4922A", "#FDF6EC"],
+      "icon": "kalash",
+      "visibility": "internal"
+    },
+    {
+      "id": "haldi",
+      "dayId": "day-23",
+      "time": "11:00 AM",
+      "category": "HALDI",
+      "title": "Haldi Ceremony",
+      "city": "Nathdwara",
+      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "A radiant morning of turmeric, marigold petals, folk tunes, and laughter.",
+      "dressCode": "Marigold, turmeric & saffron",
+      "dressSwatches": ["#F2B705", "#E88D1A", "#FDF6EC"],
+      "icon": "haldi",
+      "visibility": "internal"
+    },
+    {
+      "id": "kalash-bhaat",
+      "dayId": "day-23",
+      "time": "2:00 PM",
+      "category": "MAYARA",
+      "title": "Kalash Bharat (Bhaat / Mayara)",
+      "city": "Nathdwara",
+      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "Traditional Kalash ceremony celebrating the cherished bond with the maternal family.",
+      "dressCode": "Bandhej & festive silk",
+      "dressSwatches": ["#C2490A", "#A82038", "#F2D27A"],
+      "icon": "mayara",
+      "visibility": "internal"
+    },
+    {
+      "id": "bind-chauk",
+      "dayId": "day-24",
+      "time": "6:00 AM",
+      "category": "SACRED",
+      "title": "Bind Chauk (Var Nikasi)",
+      "city": "Nathdwara",
+      "venue": "Mahakali Bhavan / Shree Vallabh Resort, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "Auspicious early-morning departure ritual preceding the Baraat journey to Udaipur.",
+      "dressCode": "Traditional festive attire",
+      "dressSwatches": ["#C2490A", "#F2D27A", "#5C0914"],
+      "icon": "horse",
+      "visibility": "internal"
+    },
+    {
+      "id": "baraat-departure",
+      "dayId": "day-24",
+      "time": "8:00 AM",
+      "category": "BARAAT",
+      "title": "Baraat Departure to Udaipur",
+      "city": "Nathdwara → Udaipur",
+      "venue": "For Paliwal Family Residence, Udaipur",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ashish+Vatika+Udaipur",
+      "description": "Baraat proceeds for the residence of Shri Neerajji, Shri Pankajji & Shri Manishji Paliwal, Udaipur.",
+      "dressCode": "Sherwani, bandhgala, safa, saree or lehenga",
+      "dressSwatches": ["#FDF6EC", "#C2490A", "#C4922A"],
+      "icon": "horse",
+      "visibility": "all"
+    },
+    {
+      "id": "panigrahan-sanskar",
+      "dayId": "day-24",
+      "time": "1:00 PM",
+      "category": "PHERE",
+      "title": "Panigrahan Sanskar (Wedding)",
+      "city": "Udaipur",
+      "venue": "Ashish Vatika, Udaipur",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ashish+Vatika+Udaipur",
+      "description": "The sacred wedding ceremony uniting Aditya & Pragati with seven eternal vows.",
+      "dressCode": "Royal sindoor, bhagwa & gold",
+      "dressSwatches": ["#5C0914", "#DE6818", "#F2D27A"],
+      "icon": "havan",
+      "visibility": "all"
+    },
+    {
+      "id": "mahila-sangeet",
+      "dayId": "day-25",
+      "time": "6:00 PM",
+      "category": "SANGEET",
+      "title": "Mahila Sangeet",
+      "city": "Nathdwara",
+      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "An evening brimming with traditional songs, dhol beats, dance, and joy.",
+      "dressCode": "Festive ethnic · vermilion, rose & gold",
+      "dressSwatches": ["#9C1C34", "#DE6818", "#F2D27A"],
+      "icon": "dhol",
+      "visibility": "internal"
+    },
+    {
+      "id": "ganga-kalash",
+      "dayId": "day-26",
+      "time": "10:00 AM",
+      "category": "SACRED",
+      "title": "Ganga Mataji Kalash",
+      "city": "Nathdwara",
+      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "Sacred morning kalash ritual invoking purity and lifelong harmony.",
+      "dressCode": "Auspicious yellow, saffron or red",
+      "dressSwatches": ["#E89A2C", "#C2490A", "#FDF6EC"],
+      "icon": "kalash",
+      "visibility": "internal"
+    },
+    {
+      "id": "reception",
+      "dayId": "day-26",
+      "time": "Dusk till Late Night",
+      "category": "RECEPTION",
+      "title": "Ashirwad Samaroh & Preetibhoj",
+      "city": "Nathdwara",
+      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "Please grace the Reception & Dinner in Nathdwara to bless Aditya & Pragati.",
+      "dressCode": "Sindoor maroon, ivory or antique gold",
+      "dressSwatches": ["#5C0914", "#C4922A", "#FDF6EC"],
+      "icon": "dinner",
+      "visibility": "all"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "locale": "hi",
+  "musicUrl": "/wedding/rajasthani_instrumental.m4a",
+  "ganeshInvocation": "॥ श्री गणेशाय नमः ॥",
+  "topInvocations": [
+    "॥ श्री गोराजी बावजी नमः ॥",
+    "॥ श्री क्षेत्रपाल बावजी नमः ॥",
+    "॥ श्री गोत्रज माताजी ॥",
+    "॥ श्री बालाजी महाराज ॥"
+  ],
+  "shloka": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभः ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+  "preloaderStatus": [
+    "निमंत्रण पत्र सज्ज हो रहा है…",
+    "मंगल शब्द संवारे जा रहे हैं…",
+    "श्री नाथद्वारा में आपका स्वागत है…"
+  ],
+  "openInvitationLabel": "निमंत्रण खोलें",
+  "subtitle": "नाथद्वारा · उदयपुर",
+  "padharoSubtitle": "पधारो सा · परिवार एवं स्वजन",
+  "dateRange": "19 – 26 जनवरी 2027",
+  "weddingDateDisplay": "रविवार, 24 जनवरी 2027",
+  "countdownTargetISO": "2027-01-24T13:00:00+05:30",
+  "countdownLabel": "पाणिग्रहण संस्कार में शेष समय",
+  "locationShort": "आशीष वाटिका, उदयपुर · श्री वल्लभ रिसोर्ट, श्री नाथद्वारा",
+  "scrollCue": "यात्रा देखने के लिए नीचे स्क्रॉल करें",
+  "wedsLabel": "संग",
+  "nav": {
+    "story": "यात्रा",
+    "programme": "शुभ बेलाएं",
+    "venue": "प्रीतिभोज",
+    "travel": "मार्ग",
+    "contact": "परिवार"
+  },
+  "couple": {
+    "groomFirst": "आदित्य",
+    "groomFull": "चि. आदित्य महाकाली",
+    "groomCity": "नाथद्वारा",
+    "groomRelation": "सुपुत्र : श्रीमती उर्मिलादेवी – उमाशंकर महाकाली",
+    "groomNote": "सुपौत्र : स्मृतिशेष श्री रामचन्द्रजी एवं श्रीमती मोहिनीदेवी महाकाली",
+    "brideFirst": "प्रगति",
+    "brideFull": "सौ. कां. प्रगति पालीवाल",
+    "brideCity": "उदयपुर",
+    "brideRelation": "सुपुत्री : श्रीमती संतोषदेवी – श्री पंकजजी पालीवाल",
+    "brideNote": "झीलों की नगरी उदयपुर से",
+    "monogram": "AP"
+  },
+  "blessing": {
+    "eyebrow": "शुभ विवाह",
+    "intro": "मान्यवर, कुलदेवता एवं बड़ों के शुभाशीर्वाद से",
+    "hostsHeading": "स्मृतिशेष श्री रामचन्द्रजी एवं श्रीमती मोहिनीदेवी महाकाली",
+    "body": "अपने सुपौत्र चि. आदित्य संग सौ. कां. प्रगति के परिणयोत्सव के शुभ अवसर पर हम आपको सविनय हृदय से आमंत्रित करते हैं। आपका शुभ आगमन इस मांगलिक वेला की शोभा को द्विगुणित करेगा।",
+    "datePrefix": "दिनांक",
+    "familyEditionNote": "परिवार एवं निकटतम स्वजनों हेतु 19 से 26 जनवरी 2027 तक के समस्त मांगलिक कार्यक्रम।"
+  },
+  "story": {
+    "eyebrow": "48 किमी · मेवाड़ की पावन डोर",
+    "heading": "नाथद्वारा से उदयपुर",
+    "subtitle": "अरावली की सुनहरी राह पर दो परिवारों का पावन मिलन।",
+    "stops": [
+      {
+        "km": "00 किमी",
+        "title": "नाथद्वारा",
+        "place": "महाकाली भवन · रामपुरा",
+        "text": "19 जनवरी को क्षेत्रपाल पूजन, 22 को गणपति स्थापना व माताजी पूजन तथा 23 को हल्दी व कलश भारत के साथ शुभारंभ।"
+      },
+      {
+        "km": "24 किमी",
+        "title": "बारात प्रस्थान",
+        "place": "24 जनवरी · प्रातः 8:00 बजे",
+        "text": "प्रातः 6:00 बजे बिन्द चौक (वर निकासी) उपरांत प्रातः 8:00 बजे बारात श्रीमान् नीरजजी, पंकजजी व मनीषजी पालीवाल, उदयपुर के यहां जाएगी।"
+      },
+      {
+        "km": "48 किमी",
+        "title": "उदयपुर",
+        "place": "आशीष वाटिका · दोप. 1:00 बजे",
+        "text": "रविवार, 24 जनवरी 2027 को दोपहर 1:00 बजे आशीष वाटिका, उदयपुर में पाणिग्रहण संस्कार।"
+      },
+      {
+        "km": "स्वगृह",
+        "title": "श्री नाथद्वारा आगमन",
+        "place": "25 एवं 26 जनवरी · श्री वल्लभ रिसोर्ट",
+        "text": "25 को सायं 6:00 बजे महिला संगीत, 26 को प्रातः 10:00 बजे गंगा माताजी कलश तथा ढलती शाम से आशीर्वाद समारोह एवं प्रीतिभोज।"
+      }
+    ]
+  },
+  "programme": {
+    "eyebrowAll": "शुभ बेलाएं · विवाह समारोह",
+    "eyebrowInternal": "शुभ बेलाएं · संपूर्ण कार्यक्रम",
+    "heading": "मांगलिक कार्यक्रम",
+    "dressCodeLabel": "परिधान रंग",
+    "saveTheDatesLabel": "तिथि सुरक्षित करें"
+  },
+  "venue": {
+    "eyebrow": "आशीर्वाद समारोह एवं प्रीतिभोज · श्री नाथद्वारा",
+    "heading": "दीपों की पावन संध्या",
+    "receptionTime": "मंगलवार, 26 जनवरी 2027 · ढलती शाम से सुहानी रात तक",
+    "receptionSpot": "श्री वल्लभ रिसोर्ट",
+    "address": "120 फीट रोड, श्री नाथद्वारा, जिला राजसमंद, राजस्थान",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+    "directionsLabel": "दिशा-निर्देश देखें",
+    "calendarLabel": "कैलेंडर में जोड़ें",
+    "lightDiyaLabel": "एक दीप प्रज्वलित करें",
+    "diyaHint": "वर-वधू के नाम मंगलकामना का एक दीपक जलाएँ",
+    "diyaCountLabel": "मंगल दीप प्रज्वलित",
+    "saveTheDateUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aditya+%26+Pragati+Shubh+Vivah&dates=20270124T073000Z/20270126T180000Z&details=Panigrahan+Sanskar+on+24+Jan+(1:00+PM,+Ashish+Vatika,+Udaipur)+and+Reception+on+26+Jan+(Shree+Vallabh+Resort,+120+Feet+Road,+Nathdwara).&location=Nathdwara+%26+Udaipur,+Rajasthan",
+    "receptionCalendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aditya+%26+Pragati+%E2%80%94+Reception+(Nathdwara)&dates=20270126T130000Z/20270126T180000Z&details=Ashirwad+Samaroh+%26+Preetibhoj+at+Shree+Vallabh+Resort,+120+Feet+Road,+Nathdwara.&location=Shree+Vallabh+Resort,+120+Feet+Road,+Nathdwara"
+  },
+  "travel": {
+    "eyebrow": "यात्रा मार्गदर्शन",
+    "heading": "कैसे पहुँचें",
+    "openMapsLabel": "गूगल मैप्स में खोलें",
+    "items": [
+      {
+        "id": "nathdwara-udaipur",
+        "mode": "सड़क मार्ग",
+        "title": "उदयपुर ↔ नाथद्वारा",
+        "subtitle": "लगभग 1 घंटा (48 किमी)",
+        "detail": "NH-58 मार्ग आशीष वाटिका (उदयपुर) एवं श्री वल्लभ रिसोर्ट (नाथद्वारा) को सीधे जोड़ता है।"
+      },
+      {
+        "id": "air",
+        "mode": "वायु मार्ग",
+        "title": "महाराणा प्रताप विमानतल",
+        "subtitle": "UDR · उदयपुर 30 मिनट / नाथद्वारा 1 घंटा",
+        "detail": "दिल्ली, मुंबई, बेंगलुरु, हैदराबाद, अहमदाबाद व जयपुर से सीधी उड़ानें।"
+      },
+      {
+        "id": "train",
+        "mode": "रेल मार्ग",
+        "title": "उदयपुर सिटी / मावली जंक्शन",
+        "subtitle": "24×7 टैक्सी सुविधा",
+        "detail": "देश के सभी प्रमुख शहरों से नियमित रेल सेवा उपलब्ध है।"
+      },
+      {
+        "id": "weather",
+        "mode": "मौसम",
+        "title": "मेवाड़ की गुलाबी सर्दी",
+        "subtitle": "दिन ~24°C · रात्रि ~8°C",
+        "detail": "दिन में सुनहरी धूप और शाम को ठंडक — कृपया शॉल या जैकेट साथ रखें।"
+      }
+    ]
+  },
+  "family": {
+    "eyebrow": "प्रेषक",
+    "heading": "भगवतीलाल, उमाशंकर महाकाली",
+    "subtitle": "“महाकाली भवन”, रामपुरा, नाथद्वारा, जिला- राजसमन्द · आपकी उपस्थिति एवं आशीर्वाद ही हमारा सबसे बड़ा उपहार है।",
+    "shareWhatsappLabel": "व्हाट्सऐप पर भेजें",
+    "copyLinkLabel": "लिंक कॉपी करें",
+    "copiedLabel": "लिंक कॉपी हो गया",
+    "baraatNote": "नोट : बारात श्रीमान् नीरजजी, श्रीमान् पंकजजी, श्रीमान् मनीषजी पालीवाल, नि. उदयपुर के यहां दि. 24.01.2027 रविवार को प्रातः 8:00 बजे जायेगी ।",
+    "balQuote": "मांणे मामा रे ब्याव में जरूर जरूर पधारजो सा -",
+    "balQuoteNames": "मौनिष्का, युवान",
+    "sisterNote": "Most welcome in my Brother's Marriage: Shweta & Manish Joshi",
+    "specialRequest": "समस्त महाकाली परिवार",
+    "maternals": "ननिहाल पक्ष : समस्त पुरोहित परिवार, कांकरोली",
+    "footerFrom": "महाकाली परिवार",
+    "footerAddress": "“महाकाली भवन”, रामपुरा, नाथद्वारा, जिला- राजसमन्द",
+    "groups": [
+      {
+        "title": "विनीत",
+        "members": "उर्मिला – उमाशंकर महाकाली"
+      },
+      {
+        "title": "विशेष आग्रह",
+        "members": "श्रीमती सुशीलादेवी – भगवतीलालजी · श्रीमती दुर्गादेवी – शशिकान्तजी · श्रीमती उर्मिलादेवी – उमाशंकर · श्रीमती किरणदेवी – नरेन्द्रजी · श्रीमती कल्पनादेवी – लोकेशजी"
+      },
+      {
+        "title": "ननिहाल पक्ष",
+        "members": "श्रीमान् नन्दलालजी, च. महेन्द्रजी, रघुवीरजी, कमलेशजी, हरिशजी, भं. त्रिलोक एवं समस्त पुरोहित परिवार, कांकरोली"
+      },
+      {
+        "title": "स्वागतोत्सुक",
+        "members": "प्रेमलता – कौशलजी · किर्ती – विजयजी · श्वेता – मनीषजी · खुशबु – दीपेशजी · जान्हवी"
+      },
+      {
+        "title": "उत्तराकांक्षी",
+        "members": "श्रीमती कुसुम – प्रदीपजी · श्रीमती नीलम – प्रकाशजी · श्रीमती विनीता – कमलेशजी · श्रीमती कोमल – जयेशजी"
+      },
+      {
+        "title": "विशेष अनुरोध",
+        "members": "श्रीमती पुष्पा – राधेश्यामजी · श्रीमती भगवंती – स्मृतिशेष उदयलालजी · श्रीमती चंदा – स्मृतिशेष कन्हैयालालजी · श्रीमती कुसुम पालीवाल"
+      },
+      {
+        "title": "विशेष प्रतिक्षा",
+        "members": "जयश्री – मनीषजी · दुर्गा – चेतनजी · दिया – भरतजी · निशा – तुषारजी · चन्दा – कैलाशजी · गायत्री – पवनजी"
+      },
+      {
+        "title": "कृपाकांक्षी",
+        "members": "हर्षित, भव्य, नव्य, विहान, पार्थ"
+      },
+      {
+        "title": "बाल मनुहार",
+        "members": "यश्विन, हर्षद, नव्या, प्रज्ञा, डिम्पी, दिया, पवित्रा, शौर्य, हरफ, मौनिष्का, धनन्जय, परिधि, भुवन, गर्वित, युवान, नन्दिनी, कृशिव"
+      },
+      {
+        "title": "दर्शनाभिलाषी",
+        "members": "बालमुकुन्दजी, दिनेशजी, गिरिराजजी, च. दीपक, रविन्द्र, कपिल, कैलाश, हरिश, कौशल, भं. यश, युवराज, यथार्थ, निहाल, रियान, तविश, गर्व एवं समस्त महाकाली परिवार"
+      }
+    ]
+  },
+  "contacts": [
+    { "name": "संपर्क 1", "phone": "99295 28629", "tel": "+919929528629" },
+    { "name": "संपर्क 2", "phone": "99508 20327", "tel": "+919950820327" }
+  ],
+  "days": [
+    {
+      "id": "day-19",
+      "numeral": "19",
+      "month": "जन",
+      "label": "मंगलवार, 19 जनवरी",
+      "city": "नाथद्वारा",
+      "dateISO": "2027-01-19",
+      "note": "मांगलिक शुभारंभ"
+    },
+    {
+      "id": "day-22",
+      "numeral": "22",
+      "month": "जन",
+      "label": "शुक्रवार, 22 जनवरी",
+      "city": "नाथद्वारा",
+      "dateISO": "2027-01-22",
+      "note": "देव पूजन"
+    },
+    {
+      "id": "day-23",
+      "numeral": "23",
+      "month": "जन",
+      "label": "शनिवार, 23 जनवरी",
+      "city": "नाथद्वारा",
+      "dateISO": "2027-01-23",
+      "note": "हल्दी एवं कलश भारत"
+    },
+    {
+      "id": "day-24",
+      "numeral": "24",
+      "month": "जन",
+      "label": "रविवार, 24 जनवरी",
+      "city": "नाथद्वारा → उदयपुर",
+      "dateISO": "2027-01-24",
+      "note": "शुभ विवाह · पाणिग्रहण संस्कार"
+    },
+    {
+      "id": "day-25",
+      "numeral": "25",
+      "month": "जन",
+      "label": "सोमवार, 25 जनवरी",
+      "city": "नाथद्वारा",
+      "dateISO": "2027-01-25",
+      "note": "महिला संगीत"
+    },
+    {
+      "id": "day-26",
+      "numeral": "26",
+      "month": "जन",
+      "label": "मंगलवार, 26 जनवरी",
+      "city": "नाथद्वारा",
+      "dateISO": "2027-01-26",
+      "note": "गंगा कलश एवं प्रीतिभोज"
+    }
+  ],
+  "events": [
+    {
+      "id": "kshetrapal-pujan",
+      "dayId": "day-19",
+      "time": "प्रातः वेला",
+      "category": "पूजन",
+      "title": "क्षेत्रपाल पूजन",
+      "city": "नाथद्वारा",
+      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "शुभ विवाह महोत्सव के शुभारंभ पर पावन पूजन एवं आशीर्वाद।",
+      "dressCode": "भगवा अथवा हाथीदाँत पारंपरिक",
+      "dressSwatches": ["#C2490A", "#F2D27A", "#FDF6EC"],
+      "icon": "havan",
+      "visibility": "internal"
+    },
+    {
+      "id": "ganpati-sthapana",
+      "dayId": "day-22",
+      "time": "प्रातः 8:42 बजे",
+      "category": "मंगल",
+      "title": "गणपति स्थापना",
+      "city": "नाथद्वारा",
+      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "समस्त मांगलिक कार्यों की निर्विघ्न पूर्णता हेतु श्री गणेश स्थापना।",
+      "dressCode": "केसरिया, लाल अथवा पारंपरिक",
+      "dressSwatches": ["#DE6818", "#7C141F", "#F2D27A"],
+      "icon": "ganesha",
+      "visibility": "internal"
+    },
+    {
+      "id": "mataji-pujan",
+      "dayId": "day-22",
+      "time": "प्रातः 9:15 बजे",
+      "category": "पूजन",
+      "title": "माताजी पूजन",
+      "city": "नाथद्वारा",
+      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "श्रद्धा एवं भक्ति के साथ कुलदेवी माताजी का पावन पूजन।",
+      "dressCode": "लाल एवं स्वर्ण परिधान",
+      "dressSwatches": ["#8C181E", "#C4922A", "#FDF6EC"],
+      "icon": "kalash",
+      "visibility": "internal"
+    },
+    {
+      "id": "haldi",
+      "dayId": "day-23",
+      "time": "दोपहर 11:00 बजे",
+      "category": "हल्दी",
+      "title": "हल्दी रस्म",
+      "city": "नाथद्वारा",
+      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "हल्दी, गेंदे के फूलों की वर्षा, लोकगीत और परिवार की खुशियाँ।",
+      "dressCode": "पीत, हल्दी एवं केसरिया",
+      "dressSwatches": ["#F2B705", "#E88D1A", "#FDF6EC"],
+      "icon": "haldi",
+      "visibility": "internal"
+    },
+    {
+      "id": "kalash-bhaat",
+      "dayId": "day-23",
+      "time": "दोपहर 2:00 बजे",
+      "category": "कलश",
+      "title": "कलश भारत",
+      "city": "नाथद्वारा",
+      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "ननिहाल पक्ष के स्नेह एवं पारंपरिक आशीर्वाद के साथ कलश उत्सव।",
+      "dressCode": "बांधनी एवं उत्सव रेशम",
+      "dressSwatches": ["#C2490A", "#A82038", "#F2D27A"],
+      "icon": "mayara",
+      "visibility": "internal"
+    },
+    {
+      "id": "bind-chauk",
+      "dayId": "day-24",
+      "time": "प्रातः 6:00 बजे",
+      "category": "निकासी",
+      "title": "बिन्द चौक (वर निकासी)",
+      "city": "नाथद्वारा",
+      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "उदयपुर प्रस्थान से पूर्व मांगलिक वर निकासी एवं मंगल गीत।",
+      "dressCode": "पारंपरिक उत्सव परिधान",
+      "dressSwatches": ["#C2490A", "#F2D27A", "#5C0914"],
+      "icon": "horse",
+      "visibility": "internal"
+    },
+    {
+      "id": "baraat-departure",
+      "dayId": "day-24",
+      "time": "प्रातः 8:00 बजे",
+      "category": "बारात",
+      "title": "बारात प्रस्थान (उदयपुर)",
+      "city": "नाथद्वारा → उदयपुर",
+      "venue": "श्रीमान् पालीवाल परिवार निवास, उदयपुर",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ashish+Vatika+Udaipur",
+      "description": "बारात श्रीमान् नीरजजी, श्रीमान् पंकजजी, श्रीमान् मनीषजी पालीवाल, नि. उदयपुर के यहां दि. 24.01.2027 को प्रातः 8:00 बजे जायेगी।",
+      "dressCode": "शेरवानी, बंधगला, साफा, साड़ी अथवा लहंगा",
+      "dressSwatches": ["#FDF6EC", "#C2490A", "#C4922A"],
+      "icon": "horse",
+      "visibility": "all"
+    },
+    {
+      "id": "panigrahan-sanskar",
+      "dayId": "day-24",
+      "time": "दोपहर 1:00 बजे",
+      "category": "विवाह",
+      "title": "पाणिग्रहण संस्कार",
+      "city": "उदयपुर",
+      "venue": "आशीष वाटिका, उदयपुर",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ashish+Vatika+Udaipur",
+      "description": "रविवार, 24 जनवरी 2027 को आशीष वाटिका, उदयपुर में पाणिग्रहण संस्कार।",
+      "dressCode": "शाही सिंदूर, भगवा एवं स्वर्ण",
+      "dressSwatches": ["#5C0914", "#DE6818", "#F2D27A"],
+      "icon": "havan",
+      "visibility": "all"
+    },
+    {
+      "id": "mahila-sangeet",
+      "dayId": "day-25",
+      "time": "सायं 6:00 बजे",
+      "category": "संगीत",
+      "title": "महिला संगीत",
+      "city": "नाथद्वारा",
+      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "पारंपरिक गीत, ढोल की थाप और हर्षोल्लास से भरी संगीत संध्या।",
+      "dressCode": "केसरिया, गुलाबी एवं स्वर्ण",
+      "dressSwatches": ["#9C1C34", "#DE6818", "#F2D27A"],
+      "icon": "dhol",
+      "visibility": "internal"
+    },
+    {
+      "id": "ganga-kalash",
+      "dayId": "day-26",
+      "time": "प्रातः 10:00 बजे",
+      "category": "कलश",
+      "title": "गंगा माताजी कलश",
+      "city": "नाथद्वारा",
+      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "प्रातः कालीन पावन गंगा माताजी कलश एवं मंगल कामना।",
+      "dressCode": "पीला, केसरिया अथवा लाल",
+      "dressSwatches": ["#E89A2C", "#C2490A", "#FDF6EC"],
+      "icon": "kalash",
+      "visibility": "internal"
+    },
+    {
+      "id": "reception",
+      "dayId": "day-26",
+      "time": "ढलती शाम से सुहानी रात तक",
+      "category": "प्रीतिभोज",
+      "title": "आशीर्वाद समारोह एवं प्रीतिभोज",
+      "city": "नाथद्वारा",
+      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "आशीर्वाद समारोह एवं स्नेह भोज में सपरिवार सादर आमंत्रित हैं।",
+      "dressCode": "सिंदूरी मैरून, हाथीदाँत एवं स्वर्ण",
+      "dressSwatches": ["#5C0914", "#C4922A", "#FDF6EC"],
+      "icon": "dinner",
+      "visibility": "all"
+    }
+  ]
+}
