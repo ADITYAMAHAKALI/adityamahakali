@@ -49,8 +49,7 @@
     "intro": "With the divine grace of our elders & family deities",
     "hostsHeading": "Late Shri Ramchandraji & Smt. Mohinidevi Mahakali",
     "body": "cordially invite you and your family to grace the auspicious wedding ceremony (Parinayotsav) of their beloved grandson",
-    "datePrefix": "on",
-    "familyEditionNote": "Complete family edition with all ceremonies from 18th to 26th January 2027."
+    "datePrefix": "on"
   },
   "story": {
     "eyebrow": "48 KM · One Mewar Road",
@@ -147,7 +146,6 @@
     "shareWhatsappLabel": "Share on WhatsApp",
     "copyLinkLabel": "Copy Invite Link",
     "copiedLabel": "Link Copied",
-    "baraatNote": "Baraat departs on Sunday, 24th January 2027 at 8:00 AM for the residence of Shri Neerajji, Shri Pankajji & Shri Manishji Paliwal, Udaipur.",
     "balQuote": "मांणे मामा रे ब्याव में जरूर जरूर पधारजो सा -",
     "balQuoteNames": "Monishka, Yuvan",
     "sisterNote": "Most welcome in my Brother's Marriage: Shweta & Manish Joshi",
@@ -199,8 +197,16 @@
     ]
   },
   "contacts": [
-    { "name": "Family Contact 1", "phone": "99295 28629", "tel": "+919929528629" },
-    { "name": "Family Contact 2", "phone": "99508 20327", "tel": "+919950820327" }
+    {
+      "name": "Family Contact 1",
+      "phone": "99295 28629",
+      "tel": "+919929528629"
+    },
+    {
+      "name": "Family Contact 2",
+      "phone": "99508 20327",
+      "tel": "+919950820327"
+    }
   ],
   "days": [
     {
@@ -271,7 +277,7 @@
     {
       "id": "vinayak-sthapana",
       "dayId": "day-18",
-      "time": "8:42 AM",
+      "time": "10:15 AM",
       "category": "SACRED",
       "title": "Vinayak Sthapana",
       "city": "Nathdwara",
@@ -301,7 +307,7 @@
     {
       "id": "ganpati-sthapana",
       "dayId": "day-22",
-      "time": "8:42 AM",
+      "time": "08:42 AM",
       "category": "SACRED",
       "title": "Ganpati Sthapana",
       "city": "Nathdwara",
@@ -316,7 +322,7 @@
     {
       "id": "mataji-pujan",
       "dayId": "day-22",
-      "time": "9:15 AM",
+      "time": "9:30 AM",
       "category": "SACRED",
       "title": "Mataji Pujan",
       "city": "Nathdwara",
@@ -325,7 +331,7 @@
       "description": "Sacred prayers offered to the family deity with devotion and warmth.",
       "dressCode": "Traditional red or gold",
       "dressSwatches": ["#8C181E", "#C4922A", "#FDF6EC"],
-      "icon": "kalash",
+      "icon": "mayara",
       "visibility": "internal"
     },
     {
@@ -355,7 +361,7 @@
       "description": "Traditional Kalash ceremony celebrating the cherished bond with the maternal family.",
       "dressCode": "Bandhej & festive silk",
       "dressSwatches": ["#C2490A", "#A82038", "#F2D27A"],
-      "icon": "mayara",
+      "icon": "kalash",
       "visibility": "internal"
     },
     {

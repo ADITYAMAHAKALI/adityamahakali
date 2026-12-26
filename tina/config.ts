@@ -102,7 +102,6 @@ export default defineConfig({
               { type: "string", name: "hostsHeading", label: "Hosts Heading" },
               { type: "string", name: "body", label: "Body Copy", ui: { component: "textarea" } },
               { type: "string", name: "datePrefix", label: "Date Prefix" },
-              { type: "string", name: "familyEditionNote", label: "Family Edition Note" },
             ],
           },
           {

@@ -25,6 +25,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
       audience="internal"
       defaultLang={lang === "en" ? "en" : "hi"}
       hideEvents={HIDDEN_EVENTS}
+      hideLinks
       query=""
       variables={{ relativePath: "copy.json" }}
       data={{ weddingCopy: WEDDING_COPY_EN }}

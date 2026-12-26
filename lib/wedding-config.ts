@@ -107,7 +107,6 @@ export interface WeddingCopy {
     hostsHeading: string;
     body: string;
     datePrefix: string;
-    familyEditionNote: string;
   };
   story: {
     eyebrow: string;
@@ -154,7 +153,6 @@ export interface WeddingCopy {
     maternals: string;
     footerFrom: string;
     footerAddress: string;
-    baraatNote?: string;
     balQuote?: string;
     balQuoteNames?: string;
     sisterNote?: string;

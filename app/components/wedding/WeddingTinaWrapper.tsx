@@ -9,6 +9,7 @@ interface TinaWeddingProps {
   audience: WeddingAudience;
   defaultLang?: "en" | "hi";
   hideEvents?: string[];
+  hideLinks?: boolean;
   query: string;
   variables: Record<string, unknown>;
   data: { weddingCopy: WeddingCopy };
@@ -23,6 +24,7 @@ export default function WeddingTinaWrapper({
   audience,
   defaultLang,
   hideEvents,
+  hideLinks,
   query,
   variables,
   data: initialData,
@@ -33,5 +35,5 @@ export default function WeddingTinaWrapper({
     data: initialData,
   });
 
-  return <Invite audience={audience} defaultLang={defaultLang} hideEvents={hideEvents} initialCopy={data.weddingCopy} />;
+  return <Invite audience={audience} defaultLang={defaultLang} hideEvents={hideEvents} hideLinks={hideLinks} initialCopy={data.weddingCopy} />;
 }

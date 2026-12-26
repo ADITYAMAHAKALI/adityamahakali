@@ -12,6 +12,7 @@ export default function Page() {
     <WeddingTinaWrapper
       audience="internal"
       hideEvents={HIDDEN_EVENTS}
+      hideLinks
       query=""
       variables={{ relativePath: "copy.json" }}
       data={{ weddingCopy: WEDDING_COPY_EN }}

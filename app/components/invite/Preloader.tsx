@@ -151,7 +151,9 @@ export default function Preloader({
       <div className="relative z-10 flex h-full flex-col items-center justify-center px-6 text-center text-[#fdf6ec]">
         <p className="iv-deva mb-3 text-lg font-semibold tracking-wide text-[#ffe699]">{invocation}</p>
         <h1 className={`${hi ? "iv-deva font-bold" : "iv-script"} mb-8 text-5xl leading-none text-[#fffaf0] drop-shadow-[0_3px_18px_rgba(24,3,3,0.9)] sm:text-6xl`}>
-          {names[0]} <span className="iv-foil align-middle text-4xl">&amp;</span> {names[1]}
+          {names[0]}{" "}
+          <span className={`iv-foil align-middle ${hi ? "iv-deva text-3xl font-bold" : "text-4xl"}`}>{hi ? "संग" : "&"}</span>{" "}
+          {names[1]}
         </h1>
 
         <button type="button" onClick={open} disabled={phase !== "ready"} aria-label="Open invitation" className="iv-scroll">

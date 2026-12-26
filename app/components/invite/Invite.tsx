@@ -70,11 +70,13 @@ export default function Invite({
   initialCopy,
   defaultLang = "hi",
   hideEvents,
+  hideLinks = false,
 }: {
   audience: WeddingAudience;
   initialCopy?: WeddingCopy;
   defaultLang?: Lang;
   hideEvents?: string[];
+  hideLinks?: boolean;
 }) {
   const [lang, setLang] = useState<Lang>(defaultLang);
   const t = T[lang];
@@ -128,7 +130,7 @@ export default function Invite({
   const contacts = copy.contacts;
   const rsvpUrl = `https://wa.me/${contacts[0].tel.replace("+", "")}`;
   const shareUrl = pageUrl
-    ? `https://wa.me/?text=${encodeURIComponent(`${c.groomFirst} & ${c.brideFirst} — ${copy.dateRange}\n${pageUrl}`)}`
+    ? `https://wa.me/?text=${encodeURIComponent(`${c.groomFirst} ${hi ? "संग" : "&"} ${c.brideFirst} — ${copy.dateRange}\n${pageUrl}`)}`
     : "https://wa.me/";
 
   const copyLink = async () => {
@@ -241,7 +243,7 @@ export default function Invite({
               <div className="relative h-full w-full">
                 <img
                   src="/invite/couple-seated.webp"
-                  alt={`${c.groomFirst} & ${c.brideFirst}`}
+                  alt={`${c.groomFirst} ${hi ? "संग" : "&"} ${c.brideFirst}`}
                   className="absolute max-w-none"
                   style={{ left: "-28.5%", top: "18%", width: "170%", height: "auto" }}
                 />
@@ -282,14 +284,6 @@ export default function Invite({
               className={`${hi ? "iv-deva font-bold" : "iv-sc"} mt-5 text-[#2b0a07]`}
             >
               {dates}
-            </motion.p>
-            <motion.p
-              initial={{ opacity: 0, y: 14 }}
-              animate={go ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.8, delay: 1.8 }}
-              className={`${dv} mt-1 px-2 text-base font-semibold leading-snug text-[#5c0914]`}
-            >
-              {place}
             </motion.p>
 
             <motion.div
@@ -343,7 +337,7 @@ export default function Invite({
             </FadeUp>
             <div className="space-y-3">
               <FadeUp>
-                <p className={`${dv} text-lg font-semibold text-[#5a2e25]`}>{copy.blessing.intro}</p>
+                <p className={`${dv} whitespace-pre-line text-lg font-semibold text-[#5a2e25]`}>{copy.blessing.intro}</p>
               </FadeUp>
               <Words
                 key={`h${lang}`}
@@ -354,20 +348,13 @@ export default function Invite({
                 <p className={`${dv} mx-auto max-w-xl text-lg font-semibold leading-relaxed text-[#2b0a07]`}>{copy.blessing.body}</p>
               </FadeUp>
             </div>
-            {internal && (
-              <FadeUp>
-                <p className={`${dv} inline-block rounded-full border-2 border-[#c2490a]/40 bg-[#c2490a]/10 px-4 py-1.5 text-sm font-bold text-[#a83804]`}>
-                  {copy.blessing.familyEditionNote}
-                </p>
-              </FadeUp>
-            )}
+            
 
             <div className="space-y-6 pt-2">
               <SlideIn from="left" className="space-y-1">
                 <p className={`${hi ? "iv-deva font-bold" : "iv-script"} text-6xl leading-tight text-[#5c0914] sm:text-7xl`}>{c.groomFirst}</p>
                 <p className={`${hi ? "iv-deva" : "iv-sc"} text-[#c2490a]`}>{c.groomCity}</p>
                 <p className={`${dv} text-base font-semibold text-[#2b0a07]`}>{c.groomRelation}</p>
-                <p className={`${dv} text-sm font-medium text-[#5a2e25]`}>{c.groomNote}</p>
               </SlideIn>
               <FadeUp>
                 <p className={`${hi ? "iv-deva font-bold" : "iv-script"} text-3xl text-[#c2490a]`}>{copy.wedsLabel}</p>
@@ -385,6 +372,7 @@ export default function Invite({
         <Frieze kind="pair" />
 
         <Programme
+          hideLinks={hideLinks}
           lang={lang}
           copy={copy}
           other={other}
@@ -394,7 +382,7 @@ export default function Invite({
 
         {internal && !hideEvents?.length && <Journey copy={copy} lang={lang} />}
 
-        {internal && <Travel copy={copy} lang={lang} />}
+        {internal && <Travel copy={copy} lang={lang} hideLinks={hideLinks} />}
 
         {/* Venue & contact */}
         <section id="venue" className="relative z-[2] px-4 pb-10 sm:px-5">
@@ -405,6 +393,7 @@ export default function Invite({
               <p className={`${dv} mt-2 text-lg font-semibold text-[#5a2e25]`}>{copy.venue.receptionTime}</p>
               <p className={`${dv} mt-3 text-2xl font-bold text-[#2b0a07]`}>{copy.venue.receptionSpot}</p>
               <p className={`${dv} mt-1 text-base font-medium text-[#5a2e25]`}>{copy.venue.address}</p>
+              {!hideLinks && (
               <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
                 <a href={copy.venue.mapUrl} target="_blank" rel="noopener noreferrer" className={`${btn} ${dv} border-2 border-[#c2490a] text-[#c2490a]`}>
                   <UiIcon name="map" />
@@ -415,6 +404,7 @@ export default function Invite({
                   {copy.venue.calendarLabel}
                 </a>
               </div>
+              )}
 
               <div className="mt-9 border-t-2 border-[#c4922a]/35 pt-7">
                 <p className={`${hi ? "iv-deva font-bold" : "iv-sc"} mb-2 text-[#c2490a]`}>{copy.family.eyebrow}</p>

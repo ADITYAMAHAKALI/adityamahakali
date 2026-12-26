@@ -72,6 +72,7 @@ function FuncCard({
   dateISO,
   lang,
   index,
+  hideLinks,
 }: {
   ev: WeddingEvent;
   enEv: WeddingEvent;
@@ -79,6 +80,7 @@ function FuncCard({
   dateISO: string;
   lang: Lang;
   index: number;
+  hideLinks?: boolean;
 }) {
   const t = T[lang];
   const th = ICON_THEME[ev.icon];
@@ -131,6 +133,7 @@ function FuncCard({
 
       <p className={`${dev(lang)} mt-2 text-[15px] font-medium leading-relaxed text-[#3d1a14]`}>{ev.description}</p>
 
+      {!hideLinks && (
       <div className="mt-3.5 flex flex-wrap gap-2">
         <a
           href={calendarUrl(enEv, dateISO)}
@@ -154,17 +157,20 @@ function FuncCard({
           </a>
         )}
       </div>
+      )}
     </motion.article>
   );
 }
 
 export function Programme({
+  hideLinks,
   lang,
   copy,
   other,
   events,
   eyebrow,
 }: {
+  hideLinks?: boolean;
   lang: Lang;
   copy: WeddingCopy;
   other: WeddingCopy;
@@ -227,15 +233,12 @@ export function Programme({
                       dateISO={dateOf.get(ev.dayId) ?? d.dateISO}
                       lang={lang}
                       index={i + Number(d.numeral)}
+                      hideLinks={hideLinks}
                     />
                   ))}
                 </div>
 
-                {d.id === baraatDay && copy.family.baraatNote && (
-                  <div className="mt-4 rounded-2xl border-2 border-[#2a4ba0]/40 bg-[#e1e8f8] p-4">
-                    <p className={`${dev(lang)} text-base font-semibold leading-relaxed text-[#2b0a07]`}>{copy.family.baraatNote}</p>
-                  </div>
-                )}
+              
               </div>
             );
           })}
@@ -293,7 +296,7 @@ const TRAVEL_ICON: Record<string, "car" | "plane" | "train" | "sun"> = {
   weather: "sun",
 };
 
-export function Travel({ copy, lang }: { copy: WeddingCopy; lang: Lang }) {
+export function Travel({ copy, lang, hideLinks }: { copy: WeddingCopy; lang: Lang; hideLinks?: boolean }) {
   const t = T[lang];
   return (
     <section className="relative z-[2] px-4 pb-10 sm:px-5">
@@ -325,12 +328,14 @@ export function Travel({ copy, lang }: { copy: WeddingCopy; lang: Lang }) {
             </motion.div>
           ))}
         </div>
+        {!hideLinks && (
         <div className="mt-5 text-center">
           <a href={copy.venue.mapUrl} target="_blank" rel="noopener noreferrer" className={`${btn} ${dev(lang)} border-2 border-[#c2490a] text-[#c2490a]`}>
             <UiIcon name="map" />
             {copy.travel.openMapsLabel || t.directions}
           </a>
         </div>
+        )}
       </div>
     </section>
   );
