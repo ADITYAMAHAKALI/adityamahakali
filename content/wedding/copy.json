@@ -17,7 +17,7 @@
   "openInvitationLabel": "Open Invitation",
   "subtitle": "Nathdwara · Udaipur",
   "padharoSubtitle": "Padharo Sa · Family Edition",
-  "dateRange": "19 – 26 January 2027",
+  "dateRange": "18 – 26 January 2027",
   "weddingDateDisplay": "Sunday, 24th January 2027",
   "countdownTargetISO": "2027-01-24T13:00:00+05:30",
   "countdownLabel": "Until Panigrahan Sanskar",
@@ -50,7 +50,7 @@
     "hostsHeading": "Late Shri Ramchandraji & Smt. Mohinidevi Mahakali",
     "body": "cordially invite you and your family to grace the auspicious wedding ceremony (Parinayotsav) of their beloved grandson",
     "datePrefix": "on",
-    "familyEditionNote": "Complete family edition with all ceremonies from 19th to 26th January 2027."
+    "familyEditionNote": "Complete family edition with all ceremonies from 18th to 26th January 2027."
   },
   "story": {
     "eyebrow": "48 KM · One Mewar Road",
@@ -61,7 +61,7 @@
         "km": "00 KM",
         "title": "Nathdwara",
         "place": "Mahakali Bhavan · Rampura",
-        "text": "Sacred rituals begin at home in Rampura, Nathdwara, with Kshetrapal Pujan (19 Jan), Ganpati Sthapana & Mataji Pujan (22 Jan), Haldi & Kalash (23 Jan)."
+        "text": "Sacred rituals begin at home in Rampura, Nathdwara, with Vinayak Sthapana (18 Jan), Kshetrapal Pujan (19 Jan), Ganpati Sthapana & Mataji Pujan (22 Jan), Haldi & Kalash (23 Jan)."
       },
       {
         "km": "24 KM",
@@ -161,20 +161,8 @@
         "members": "Urmila – Umashankar Mahakali"
       },
       {
-        "title": "Vishesh Agrah",
-        "members": "Smt. Sushiladevi – Bhagwatilalji · Smt. Durgadevi – Shashikantji · Smt. Urmiladevi – Umashankar · Smt. Kirandevi – Narendraji · Smt. Kalpanadevi – Lokeshji"
-      },
-      {
-        "title": "Nanihal Paksh",
-        "members": "Shriman Nandlalji, Ch. Mahendraji, Raghuveerji, Kamleshji, Harishji, Bh. Trilok & all Purohit Family, Kankroli"
-      },
-      {
-        "title": "Swagatotsuk",
-        "members": "Premlata – Kaushalji · Kirti – Vijayji · Shweta – Manishji · Khushbu – Dipeshji · Janhvi"
-      },
-      {
-        "title": "Uttarakankshi",
-        "members": "Smt. Kusum – Pradeepji · Smt. Neelam – Prakashji · Smt. Vinita – Kamleshji · Smt. Komal – Jayeshji"
+        "title": "Kripakankshi",
+        "members": "Harshit, Bhavya, Navya, Vihaan, Parth"
       },
       {
         "title": "Vishesh Anurodh",
@@ -185,12 +173,24 @@
         "members": "Jayshree – Manishji · Durga – Chetanji · Diya – Bharatji · Nisha – Tusharji · Chanda – Kailashji · Gayatri – Pawanji"
       },
       {
-        "title": "Kripakankshi",
-        "members": "Harshit, Bhavya, Navya, Vihaan, Parth"
+        "title": "Vishesh Agrah",
+        "members": "Smt. Sushiladevi – Bhagwatilalji · Smt. Durgadevi – Shashikantji · Smt. Urmiladevi – Umashankar · Smt. Kirandevi – Narendraji · Smt. Kalpanadevi – Lokeshji"
+      },
+      {
+        "title": "Uttarakankshi",
+        "members": "Smt. Kusum – Pradeepji · Smt. Neelam – Prakashji · Smt. Vinita – Kamleshji · Smt. Komal – Jayeshji"
       },
       {
         "title": "Bal Manuhar",
         "members": "Yashwin, Harshad, Navya, Pragya, Dimpy, Diya, Pavitra, Shaurya, Haraf, Monishka, Dhananjay, Paridhi, Bhuvan, Garvit, Yuvan, Nandini, Krishiv"
+      },
+      {
+        "title": "Nanihal Paksh",
+        "members": "Shriman Nandlalji, Ch. Mahendraji, Raghuveerji, Kamleshji, Harishji, Bh. Trilok & all Purohit Family, Kankroli"
+      },
+      {
+        "title": "Swagatotsuk",
+        "members": "Premlata – Kaushalji · Kirti – Vijayji · Shweta – Manishji · Khushbu – Dipeshji · Janhvi"
       },
       {
         "title": "Darshanabhilashi",
@@ -203,6 +203,15 @@
     { "name": "Family Contact 2", "phone": "99508 20327", "tel": "+919950820327" }
   ],
   "days": [
+    {
+      "id": "day-18",
+      "numeral": "18",
+      "month": "Jan",
+      "label": "Monday, 18th January",
+      "city": "Nathdwara",
+      "dateISO": "2027-01-18",
+      "note": "Vinayak Sthapana"
+    },
     {
       "id": "day-19",
       "numeral": "19",
@@ -259,6 +268,21 @@
     }
   ],
   "events": [
+    {
+      "id": "vinayak-sthapana",
+      "dayId": "day-18",
+      "time": "8:42 AM",
+      "category": "SACRED",
+      "title": "Vinayak Sthapana",
+      "city": "Nathdwara",
+      "venue": "Mahakali Bhavan, Rampura, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mahakali+Bhavan+Rampura+Nathdwara",
+      "description": "Welcoming Lord Vinayak with prayers, to bless every ceremony that follows.",
+      "dressCode": "Kesariya, red or festive ethnic",
+      "dressSwatches": ["#C2490A", "#F2D27A", "#FDF6EC"],
+      "icon": "ganesha",
+      "visibility": "internal"
+    },
     {
       "id": "kshetrapal-pujan",
       "dayId": "day-19",
@@ -407,6 +431,21 @@
       "dressCode": "Auspicious yellow, saffron or red",
       "dressSwatches": ["#E89A2C", "#C2490A", "#FDF6EC"],
       "icon": "kalash",
+      "visibility": "internal"
+    },
+    {
+      "id": "carnival",
+      "dayId": "day-26",
+      "time": "3:00 PM",
+      "category": "CARNIVAL",
+      "title": "Carnival",
+      "city": "Nathdwara",
+      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "description": "An afternoon of games, music and fun for all ages before the evening Reception.",
+      "dressCode": "Festive, colourful & comfortable",
+      "dressSwatches": ["#D4700A", "#C2490A", "#FDF6EC"],
+      "icon": "sun",
       "visibility": "internal"
     },
     {

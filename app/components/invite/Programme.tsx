@@ -355,6 +355,18 @@ export function Families({ copy, lang }: { copy: WeddingCopy; lang: Lang }) {
             className={`${lang === "hi" ? "iv-deva font-bold" : "iv-script"} text-3xl text-[#5c0914] sm:text-4xl`}
           />
         </div>
+        {(copy.family.balQuote || copy.family.sisterNote) && (
+          <FadeUp className="mb-6 space-y-2 text-center">
+            {copy.family.balQuote && (
+              <p className="iv-deva text-lg font-bold text-[#5c0914]">
+                {copy.family.balQuote} <span className="text-[#c2490a]">{copy.family.balQuoteNames}</span>
+              </p>
+            )}
+            {copy.family.sisterNote && (
+              <p className={`${dev(lang)} text-base font-semibold text-[#5a2e25]`}>{copy.family.sisterNote}</p>
+            )}
+          </FadeUp>
+        )}
         <div className="space-y-4">
           {groups.map((g, i) => {
             const c = TILE_COLORS[i % TILE_COLORS.length];
@@ -383,19 +395,6 @@ export function Families({ copy, lang }: { copy: WeddingCopy; lang: Lang }) {
             );
           })}
         </div>
-
-        {(copy.family.balQuote || copy.family.sisterNote) && (
-          <FadeUp className="mt-6 space-y-2 text-center">
-            {copy.family.balQuote && (
-              <p className="iv-deva text-lg font-bold text-[#5c0914]">
-                {copy.family.balQuote} <span className="text-[#c2490a]">{copy.family.balQuoteNames}</span>
-              </p>
-            )}
-            {copy.family.sisterNote && (
-              <p className={`${dev(lang)} text-base font-semibold text-[#5a2e25]`}>{copy.family.sisterNote}</p>
-            )}
-          </FadeUp>
-        )}
       </div>
     </section>
   );

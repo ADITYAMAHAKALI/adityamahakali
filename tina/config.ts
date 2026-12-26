@@ -261,6 +261,7 @@ export default defineConfig({
                   "havan",
                   "dhol",
                   "safa",
+                  "sun",
                   "dinner",
                   "rings",
                 ],

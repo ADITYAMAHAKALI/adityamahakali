@@ -10,6 +10,7 @@ export const ICON_THEME: Record<WeddingEventIcon, { art: string; color: string; 
   kalash: { art: "kalash", color: "#13795B", tint: "#DDF3EA" },
   mayara: { art: "mayara", color: "#B0406B", tint: "#F9E3EC" },
   horse: { art: "horse", color: "#2A4BA0", tint: "#E1E8F8" },
+  sun: { art: "sun", color: "#D4700A", tint: "#FDEBD3" },
   safa: { art: "safa", color: "#7A4A12", tint: "#F4E7D2" },
   dhol: { art: "dhol", color: "#8E2F9E", tint: "#F3E2F6" },
   rings: { art: "rings", color: "#A4161A", tint: "#FADCDD" },
@@ -34,7 +35,7 @@ const utc = (ms: number) => {
   return `${d.getUTCFullYear()}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}T${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}00Z`;
 };
 
-const DURATION: Partial<Record<WeddingEventIcon, number>> = { dinner: 300, dhol: 240 };
+const DURATION: Partial<Record<WeddingEventIcon, number>> = { dinner: 300, dhol: 240, sun: 180 };
 
 /** Google Calendar link built from the English event text and its day's ISO date (IST). */
 export function calendarUrl(ev: WeddingEvent, dateISO: string) {

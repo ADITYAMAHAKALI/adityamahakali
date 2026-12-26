@@ -69,17 +69,22 @@ export default function Invite({
   audience,
   initialCopy,
   defaultLang = "hi",
+  hideEvents,
 }: {
   audience: WeddingAudience;
   initialCopy?: WeddingCopy;
   defaultLang?: Lang;
+  hideEvents?: string[];
 }) {
   const [lang, setLang] = useState<Lang>(defaultLang);
   const t = T[lang];
   const hi = lang === "hi";
   const copy: WeddingCopy = hi ? WEDDING_COPY_HI : (initialCopy ?? WEDDING_COPY_EN);
   const other: WeddingCopy = hi ? (initialCopy ?? WEDDING_COPY_EN) : WEDDING_COPY_HI;
-  const events = useMemo(() => getEventsForAudience(audience, copy.events), [audience, copy.events]);
+  const events = useMemo(
+    () => getEventsForAudience(audience, copy.events).filter((e) => !hideEvents?.includes(e.id)),
+    [audience, copy.events, hideEvents],
+  );
   const internal = audience === "internal";
   const c = copy.couple;
 
@@ -387,7 +392,7 @@ export default function Invite({
           eyebrow={internal ? copy.programme.eyebrowInternal : copy.programme.eyebrowAll}
         />
 
-        {internal && <Journey copy={copy} lang={lang} />}
+        {internal && !hideEvents?.length && <Journey copy={copy} lang={lang} />}
 
         {internal && <Travel copy={copy} lang={lang} />}
 

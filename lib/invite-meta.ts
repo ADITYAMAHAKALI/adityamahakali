@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 
-export type InviteKind = "reception" | "wedding";
+export type InviteKind = "reception" | "wedding" | "patrika";
 export type InviteLang = "en" | "hi";
 
 export const inviteViewport: Viewport = {
@@ -12,11 +12,13 @@ export const inviteViewport: Viewport = {
 const ROUTE: Record<InviteKind, string> = {
   reception: "/reception-invitation",
   wedding: "/wedding-invitation",
+  patrika: "/patrika",
 };
 
 const IMAGE: Record<InviteKind, string> = {
   reception: "/invite/og-reception.jpg",
   wedding: "/invite/og-wedding.jpg",
+  patrika: "/invite/og-wedding.jpg",
 };
 
 const TEXT: Record<InviteKind, Record<InviteLang, { title: string; description: string; alt: string }>> = {
@@ -34,18 +36,32 @@ const TEXT: Record<InviteKind, Record<InviteLang, { title: string; description: 
       alt: "आदित्य & प्रगति — आशीर्वाद समारोह, 26 जनवरी 2027",
     },
   },
+  patrika: {
+    en: {
+      title: "Aditya & Pragati — Wedding Patrika",
+      description:
+        "You are warmly invited to the wedding celebrations of Aditya & Pragati, 18–26 January 2027, in Nathdwara and Udaipur. Padharo Sa!",
+      alt: "Aditya & Pragati — Wedding Patrika, 18–26 January 2027",
+    },
+    hi: {
+      title: "आदित्य & प्रगति — विवाह पत्रिका",
+      description:
+        "आदित्य एवं प्रगति के मंगल परिणयोत्सव में आप सादर आमंत्रित हैं — 18 से 26 जनवरी 2027, नाथद्वारा एवं उदयपुर। पधारो सा!",
+      alt: "आदित्य & प्रगति — विवाह पत्रिका, 18–26 जनवरी 2027",
+    },
+  },
   wedding: {
     en: {
       title: "Aditya & Pragati — Wedding Invitation",
       description:
-        "You are warmly invited to every ceremony of Aditya & Pragati's wedding, 19–26 January 2027, in Nathdwara and Udaipur. Padharo Sa!",
-      alt: "Aditya & Pragati — Wedding Invitation, 19–26 January 2027",
+        "You are warmly invited to every ceremony of Aditya & Pragati's wedding, 18–26 January 2027, in Nathdwara and Udaipur. Padharo Sa!",
+      alt: "Aditya & Pragati — Wedding Invitation, 18–26 January 2027",
     },
     hi: {
       title: "आदित्य & प्रगति — विवाह निमंत्रण",
       description:
-        "आदित्य एवं प्रगति के मंगल परिणयोत्सव के समस्त कार्यक्रमों में आप सादर आमंत्रित हैं — 19 से 26 जनवरी 2027, नाथद्वारा एवं उदयपुर। पधारो सा!",
-      alt: "आदित्य & प्रगति — विवाह निमंत्रण, 19–26 जनवरी 2027",
+        "आदित्य एवं प्रगति के मंगल परिणयोत्सव के समस्त कार्यक्रमों में आप सादर आमंत्रित हैं — 18 से 26 जनवरी 2027, नाथद्वारा एवं उदयपुर। पधारो सा!",
+      alt: "आदित्य & प्रगति — विवाह निमंत्रण, 18–26 जनवरी 2027",
     },
   },
 };
