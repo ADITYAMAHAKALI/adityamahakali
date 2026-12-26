@@ -14,6 +14,7 @@ export type WeddingEventIcon =
   | "horse"
   | "havan"
   | "dhol"
+  | "safa"
   | "dinner";
 
 export interface WeddingEvent {

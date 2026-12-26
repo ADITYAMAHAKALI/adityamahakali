@@ -266,8 +266,8 @@
       "category": "SACRED",
       "title": "Kshetrapal Pujan",
       "city": "Nathdwara",
-      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "venue": "Mahakali Bhavan, Rampura, Nathdwara",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mahakali+Bhavan+Rampura+Nathdwara",
       "description": "Seeking divine protection and auspicious blessings as the wedding rituals commence.",
       "dressCode": "Traditional saffron or ivory",
       "dressSwatches": ["#C2490A", "#F2D27A", "#FDF6EC"],
@@ -346,7 +346,7 @@
       "description": "Auspicious early-morning departure ritual preceding the Baraat journey to Udaipur.",
       "dressCode": "Traditional festive attire",
       "dressSwatches": ["#C2490A", "#F2D27A", "#5C0914"],
-      "icon": "horse",
+      "icon": "safa",
       "visibility": "internal"
     },
     {
@@ -362,7 +362,7 @@
       "dressCode": "Sherwani, bandhgala, safa, saree or lehenga",
       "dressSwatches": ["#FDF6EC", "#C2490A", "#C4922A"],
       "icon": "horse",
-      "visibility": "all"
+      "visibility": "internal"
     },
     {
       "id": "panigrahan-sanskar",
@@ -376,8 +376,8 @@
       "description": "The sacred wedding ceremony uniting Aditya & Pragati with seven eternal vows.",
       "dressCode": "Royal sindoor, bhagwa & gold",
       "dressSwatches": ["#5C0914", "#DE6818", "#F2D27A"],
-      "icon": "havan",
-      "visibility": "all"
+      "icon": "rings",
+      "visibility": "internal"
     },
     {
       "id": "mahila-sangeet",
@@ -401,9 +401,9 @@
       "category": "SACRED",
       "title": "Ganga Mataji Kalash",
       "city": "Nathdwara",
-      "venue": "Shree Vallabh Resort, 120 Feet Road, Nathdwara",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
-      "description": "Sacred morning kalash ritual invoking purity and lifelong harmony.",
+      "venue": "Mahakali Bhavan → Gangaur Ghat → back to Mahakali Bhavan",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gangaur+Ghat+Nathdwara",
+      "description": "Sacred morning procession carrying the Ganga Mataji kalash from Mahakali Bhavan to Gangaur Ghat, and back home.",
       "dressCode": "Auspicious yellow, saffron or red",
       "dressSwatches": ["#E89A2C", "#C2490A", "#FDF6EC"],
       "icon": "kalash",

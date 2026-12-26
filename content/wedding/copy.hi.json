@@ -61,7 +61,7 @@
         "km": "00 किमी",
         "title": "नाथद्वारा",
         "place": "महाकाली भवन · रामपुरा",
-        "text": "19 जनवरी को क्षेत्रपाल पूजन, 22 को गणपति स्थापना व माताजी पूजन तथा 23 को हल्दी व कलश भारत के साथ शुभारंभ।"
+        "text": "19 जनवरी को क्षेत्रपाल पूजन, 22 को गणपति स्थापना व माताजी पूजन तथा 23 को हल्दी व कलश  के साथ शुभारंभ।"
       },
       {
         "km": "24 किमी",
@@ -143,7 +143,7 @@
   "family": {
     "eyebrow": "प्रेषक",
     "heading": "भगवतीलाल, उमाशंकर महाकाली",
-    "subtitle": "“महाकाली भवन”, रामपुरा, नाथद्वारा, जिला- राजसमन्द · आपकी उपस्थिति एवं आशीर्वाद ही हमारा सबसे बड़ा उपहार है।",
+    "subtitle": "“महाकाली भवन”, रामपुरा, नाथद्वारा · आपकी उपस्थिति एवं आशीर्वाद ही हमारा सबसे बड़ा उपहार है।",
     "shareWhatsappLabel": "व्हाट्सऐप पर भेजें",
     "copyLinkLabel": "लिंक कॉपी करें",
     "copiedLabel": "लिंक कॉपी हो गया",
@@ -154,7 +154,7 @@
     "specialRequest": "समस्त महाकाली परिवार",
     "maternals": "ननिहाल पक्ष : समस्त पुरोहित परिवार, कांकरोली",
     "footerFrom": "महाकाली परिवार",
-    "footerAddress": "“महाकाली भवन”, रामपुरा, नाथद्वारा, जिला- राजसमन्द",
+    "footerAddress": "“महाकाली भवन”, रामपुरा, नाथद्वारा",
     "groups": [
       {
         "title": "विनीत",
@@ -228,7 +228,7 @@
       "label": "शनिवार, 23 जनवरी",
       "city": "नाथद्वारा",
       "dateISO": "2027-01-23",
-      "note": "हल्दी एवं कलश भारत"
+      "note": "हल्दी एवं कलश "
     },
     {
       "id": "day-24",
@@ -266,8 +266,8 @@
       "category": "पूजन",
       "title": "क्षेत्रपाल पूजन",
       "city": "नाथद्वारा",
-      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
+      "venue": "महाकाली भवन, रामपुरा, श्री नाथद्वारा",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mahakali+Bhavan+Rampura+Nathdwara",
       "description": "शुभ विवाह महोत्सव के शुभारंभ पर पावन पूजन एवं आशीर्वाद।",
       "dressCode": "भगवा अथवा हाथीदाँत पारंपरिक",
       "dressSwatches": ["#C2490A", "#F2D27A", "#FDF6EC"],
@@ -324,7 +324,7 @@
       "dayId": "day-23",
       "time": "दोपहर 2:00 बजे",
       "category": "कलश",
-      "title": "कलश भारत",
+      "title": "कलश ",
       "city": "नाथद्वारा",
       "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
@@ -346,7 +346,7 @@
       "description": "उदयपुर प्रस्थान से पूर्व मांगलिक वर निकासी एवं मंगल गीत।",
       "dressCode": "पारंपरिक उत्सव परिधान",
       "dressSwatches": ["#C2490A", "#F2D27A", "#5C0914"],
-      "icon": "horse",
+      "icon": "safa",
       "visibility": "internal"
     },
     {
@@ -362,7 +362,7 @@
       "dressCode": "शेरवानी, बंधगला, साफा, साड़ी अथवा लहंगा",
       "dressSwatches": ["#FDF6EC", "#C2490A", "#C4922A"],
       "icon": "horse",
-      "visibility": "all"
+      "visibility": "internal"
     },
     {
       "id": "panigrahan-sanskar",
@@ -376,8 +376,8 @@
       "description": "रविवार, 24 जनवरी 2027 को आशीष वाटिका, उदयपुर में पाणिग्रहण संस्कार।",
       "dressCode": "शाही सिंदूर, भगवा एवं स्वर्ण",
       "dressSwatches": ["#5C0914", "#DE6818", "#F2D27A"],
-      "icon": "havan",
-      "visibility": "all"
+      "icon": "rings",
+      "visibility": "internal"
     },
     {
       "id": "mahila-sangeet",
@@ -401,9 +401,9 @@
       "category": "कलश",
       "title": "गंगा माताजी कलश",
       "city": "नाथद्वारा",
-      "venue": "श्री वल्लभ रिसोर्ट, 120 फीट रोड, श्री नाथद्वारा",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shree+Vallabh+Resort+120+Feet+Road+Nathdwara",
-      "description": "प्रातः कालीन पावन गंगा माताजी कलश एवं मंगल कामना।",
+      "venue": "महाकाली भवन से गंगौर घाट, पुनः महाकाली भवन",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gangaur+Ghat+Nathdwara",
+      "description": "प्रातः कालीन पावन गंगा माताजी कलश यात्रा: महाकाली भवन से गंगौर घाट और पुनः वापसी।",
       "dressCode": "पीला, केसरिया अथवा लाल",
       "dressSwatches": ["#E89A2C", "#C2490A", "#FDF6EC"],
       "icon": "kalash",

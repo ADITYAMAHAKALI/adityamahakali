@@ -6,7 +6,7 @@ export default function robots() {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/private/', '/wedding-invitation', '/padharo-sa'],
+        disallow: ['/api/', '/private/', '/reception-invitation', '/wedding-invitation'],
         crawlDelay: 1,
       },
       {

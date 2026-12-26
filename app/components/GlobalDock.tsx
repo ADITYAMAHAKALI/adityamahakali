@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import BottomDock from "./BottomDock";
 import { dockItems } from "./dockItems";
 
-const HIDDEN_PREFIXES = ["/wedding-invitation", "/padharo-sa"];
+const HIDDEN_PREFIXES = ["/reception-invitation", "/wedding-invitation"];
 
 export default function GlobalDock() {
   const pathname = usePathname();

@@ -260,6 +260,7 @@ export default defineConfig({
                   "horse",
                   "havan",
                   "dhol",
+                  "safa",
                   "dinner",
                   "rings",
                 ],

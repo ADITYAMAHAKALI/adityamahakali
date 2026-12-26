@@ -1,27 +1,14 @@
-import type { Metadata } from "next";
 import WeddingTinaWrapper from "@/app/components/wedding/WeddingTinaWrapper";
 import { WEDDING_COPY_EN } from "@/lib/wedding-config";
+import { inviteMetadata, inviteViewport } from "@/lib/invite-meta";
 
-export const metadata: Metadata = {
-  title: "Aditya & Pragati — Wedding Invitation",
-  description:
-    "Celebrate the wedding of Aditya & Pragati — 24th January 2027 in Udaipur and Reception on 26th January 2027 in Nathdwara.",
-  robots: {
-    index: false,
-    follow: false,
-  },
-  openGraph: {
-    title: "Aditya & Pragati — 24–26 January 2027",
-    description:
-      "You are warmly invited to celebrate the wedding of Aditya & Pragati in Udaipur & Nathdwara.",
-    images: ["/wedding/hero-bhagwa.jpg"],
-  },
-};
+export const viewport = inviteViewport;
+export const metadata = inviteMetadata("wedding", "en");
 
-export default function WeddingInvitationPage() {
+export default function Page() {
   return (
     <WeddingTinaWrapper
-      audience="all"
+      audience="internal"
       query=""
       variables={{ relativePath: "copy.json" }}
       data={{ weddingCopy: WEDDING_COPY_EN }}

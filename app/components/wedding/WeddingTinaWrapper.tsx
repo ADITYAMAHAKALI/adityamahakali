@@ -3,10 +3,11 @@
 import React from "react";
 import { useTina } from "tinacms/dist/react";
 import type { WeddingAudience, WeddingCopy } from "@/lib/wedding-config";
-import WeddingInvitation from "./WeddingInvitation";
+import Invite from "../invite/Invite";
 
 interface TinaWeddingProps {
   audience: WeddingAudience;
+  defaultLang?: "en" | "hi";
   query: string;
   variables: Record<string, unknown>;
   data: { weddingCopy: WeddingCopy };
@@ -19,6 +20,7 @@ interface TinaWeddingProps {
  */
 export default function WeddingTinaWrapper({
   audience,
+  defaultLang,
   query,
   variables,
   data: initialData,
@@ -29,5 +31,5 @@ export default function WeddingTinaWrapper({
     data: initialData,
   });
 
-  return <WeddingInvitation audience={audience} initialCopy={data.weddingCopy} />;
+  return <Invite audience={audience} defaultLang={defaultLang} initialCopy={data.weddingCopy} />;
 }
