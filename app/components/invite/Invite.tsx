@@ -353,7 +353,6 @@ export default function Invite({
             <div className="space-y-6 pt-2">
               <SlideIn from="left" className="space-y-1">
                 <p className={`${hi ? "iv-deva font-bold" : "iv-script"} text-6xl leading-tight text-[#5c0914] sm:text-7xl`}>{c.groomFirst}</p>
-                <p className={`${hi ? "iv-deva" : "iv-sc"} text-[#c2490a]`}>{c.groomCity}</p>
                 <p className={`${dv} text-base font-semibold text-[#2b0a07]`}>{c.groomRelation}</p>
               </SlideIn>
               <FadeUp>
@@ -361,9 +360,7 @@ export default function Invite({
               </FadeUp>
               <SlideIn from="right" className="space-y-1">
                 <p className={`${hi ? "iv-deva font-bold" : "iv-script"} text-6xl leading-tight text-[#5c0914] sm:text-7xl`}>{c.brideFirst}</p>
-                <p className={`${hi ? "iv-deva" : "iv-sc"} text-[#c2490a]`}>{c.brideCity}</p>
                 <p className={`${dv} text-base font-semibold text-[#2b0a07]`}>{c.brideRelation}</p>
-                <p className={`${dv} text-sm font-medium text-[#5a2e25]`}>{c.brideNote}</p>
               </SlideIn>
             </div>
           </div>

@@ -50,9 +50,9 @@ export function Frieze({ kind }: { kind: "pair" | "temple" }) {
     <div className="relative z-[2] mx-auto flex max-w-2xl items-end justify-between gap-2 px-3 py-6" aria-hidden="true">
       {kind === "pair" ? (
         <>
-          <Piece kind="hanuman" from="left" />
+          <Piece kind="shiv" from="left" />
           <Rule />
-          <Piece kind="shiv" from="right" />
+          <Piece kind="hanuman" from="right" />
         </>
       ) : (
         <>
