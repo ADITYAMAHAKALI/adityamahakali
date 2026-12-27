@@ -16,7 +16,7 @@ function Lotus() {
 const ART = {
   hanuman: { src: "/invite/hanuman.webp", w: 480, h: 514, cls: "h-24 sm:h-32" },
   shiv: { src: "/invite/shiv.webp", w: 408, h: 520, cls: "h-24 sm:h-32" },
-  temple: { src: "/invite/temple.webp", w: 640, h: 493, cls: "h-24 sm:h-32" },
+  temple: { src: "/invite/temple.webp", w: 640, h: 498, cls: "h-24 sm:h-32" },
 };
 
 function Rule() {

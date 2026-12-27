@@ -313,7 +313,7 @@ export default function Invite({
           <span className="iv-scene-ground" />
           <img src="/invite/scene-shiv.webp" alt="" className="iv-piece iv-shiv" width={520} height={663} />
           <img src="/invite/scene-hanuman.webp" alt="" className="iv-piece iv-hanuman" width={640} height={686} />
-          <img src="/invite/scene-temple.webp" alt="" className="iv-piece iv-temple" width={880} height={678} />
+          <img src="/invite/scene-temple.webp" alt="" className="iv-piece iv-temple" width={880} height={684} />
         </motion.div>
       </header>
 
