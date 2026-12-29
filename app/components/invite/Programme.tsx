@@ -73,6 +73,7 @@ function FuncCard({
   lang,
   index,
   hideLinks,
+  verticalReveal,
 }: {
   ev: WeddingEvent;
   enEv: WeddingEvent;
@@ -81,6 +82,7 @@ function FuncCard({
   lang: Lang;
   index: number;
   hideLinks?: boolean;
+  verticalReveal?: boolean;
 }) {
   const t = T[lang];
   const th = ICON_THEME[ev.icon];
@@ -90,19 +92,27 @@ function FuncCard({
   return (
     <motion.article
       ref={ref}
-      initial={{ opacity: 0, x: index % 2 === 0 ? -48 : 48, filter: "blur(6px)" }}
-      whileInView={{ opacity: 1, x: 0, filter: "blur(0px)" }}
-      viewport={{ once: true, amount: 0.25 }}
-      transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+      initial={
+        verticalReveal
+          ? { opacity: 0, y: 20, filter: "blur(4px)" }
+          : { opacity: 0, x: index % 2 === 0 ? -48 : 48, filter: "blur(6px)" }
+      }
+      whileInView={verticalReveal ? { opacity: 1, y: 0, filter: "blur(0px)" } : { opacity: 1, x: 0, filter: "blur(0px)" }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: verticalReveal ? 0.6 : 0.8, ease: [0.22, 1, 0.36, 1] }}
       className="relative overflow-hidden rounded-2xl border-2 bg-[#fffdf9] p-4 sm:p-5"
       style={{ borderColor: `${th.color}66`, borderTopWidth: 5, borderTopColor: th.color, boxShadow: "0 10px 30px -18px rgba(52,11,8,0.4)" }}
     >
       <div className="flex items-start gap-4">
         <motion.div
-          initial={{ scale: 0.3, rotate: -20, opacity: 0 }}
-          whileInView={{ scale: 1, rotate: 0, opacity: 1 }}
-          viewport={{ once: true, amount: 0.6 }}
-          transition={{ type: "spring", stiffness: 240, damping: 13, delay: 0.25 }}
+          initial={verticalReveal ? { scale: 0.85, opacity: 0 } : { scale: 0.3, rotate: -20, opacity: 0 }}
+          whileInView={verticalReveal ? { scale: 1, opacity: 1 } : { scale: 1, rotate: 0, opacity: 1 }}
+          viewport={{ once: true, amount: 0.4 }}
+          transition={
+            verticalReveal
+              ? { duration: 0.45, delay: 0.08, ease: [0.22, 1, 0.36, 1] }
+              : { type: "spring", stiffness: 240, damping: 13, delay: 0.25 }
+          }
           className="shrink-0"
         >
           <FuncIcon icon={ev.icon} className={`iv-ic iv-ic-${ev.icon} ${live ? "iv-live" : ""} h-[5.5rem] w-[5.5rem] sm:h-24 sm:w-24`} />
@@ -164,6 +174,8 @@ function FuncCard({
 
 export function Programme({
   hideLinks,
+  hideWeekStrip,
+  verticalReveal,
   lang,
   copy,
   other,
@@ -171,6 +183,8 @@ export function Programme({
   eyebrow,
 }: {
   hideLinks?: boolean;
+  hideWeekStrip?: boolean;
+  verticalReveal?: boolean;
   lang: Lang;
   copy: WeddingCopy;
   other: WeddingCopy;
@@ -197,9 +211,9 @@ export function Programme({
           />
         </div>
 
-        {days.length > 1 && <WeekStrip copy={copy} events={events} lang={lang} />}
+        {!hideWeekStrip && days.length > 1 && <WeekStrip copy={copy} events={events} lang={lang} />}
 
-        <div className="mt-12 space-y-12">
+        <div className={hideWeekStrip ? "space-y-12" : "mt-12 space-y-12"}>
           {days.map((d) => {
             const items = events.filter((e) => e.dayId === d.id);
             return (
@@ -234,6 +248,7 @@ export function Programme({
                       lang={lang}
                       index={i + Number(d.numeral)}
                       hideLinks={hideLinks}
+                      verticalReveal={verticalReveal}
                     />
                   ))}
                 </div>

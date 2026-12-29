@@ -13,6 +13,7 @@ export default function Page() {
       audience="internal"
       hideEvents={HIDDEN_EVENTS}
       hideLinks
+      patrika
       query=""
       variables={{ relativePath: "copy.json" }}
       data={{ weddingCopy: WEDDING_COPY_EN }}

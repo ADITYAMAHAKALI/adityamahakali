@@ -39,12 +39,17 @@ export function playChime(pitch = 587.33) {
   }
 }
 
-export const MusicPlayer = React.forwardRef<MusicHandle>(function MusicPlayer(_, ref) {
+export const MusicPlayer = React.forwardRef<MusicHandle, { autoStart?: boolean }>(function MusicPlayer(
+  { autoStart = false },
+  ref,
+) {
   const [playing, setPlaying] = useState(false);
   const [progress, setProgress] = useState(0);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const buttonRef = useRef<HTMLButtonElement | null>(null);
   const fadeRef = useRef<number | null>(null);
   const autoMuteRef = useRef<number | null>(null);
+  const manualRef = useRef(false);
 
   const clearFade = () => {
     if (fadeRef.current) window.clearInterval(fadeRef.current);
@@ -56,7 +61,7 @@ export const MusicPlayer = React.forwardRef<MusicHandle>(function MusicPlayer(_,
       const a = new Audio(MUSIC_URL);
       a.loop = true;
       a.volume = 0;
-      a.preload = "metadata";
+      a.preload = autoStart ? "auto" : "metadata";
       a.addEventListener("timeupdate", () => {
         if (a.duration > 0) setProgress(a.currentTime / a.duration);
       });
@@ -65,7 +70,7 @@ export const MusicPlayer = React.forwardRef<MusicHandle>(function MusicPlayer(_,
     return audioRef.current;
   };
 
-  const play = async () => {
+  const play = async (): Promise<boolean> => {
     const a = ensure();
     clearFade();
     try {
@@ -77,8 +82,10 @@ export const MusicPlayer = React.forwardRef<MusicHandle>(function MusicPlayer(_,
         a.volume = v;
         if (v >= 0.55) clearFade();
       }, 80);
+      return true;
     } catch {
       setPlaying(false);
+      return false;
     }
   };
 
@@ -111,13 +118,73 @@ export const MusicPlayer = React.forwardRef<MusicHandle>(function MusicPlayer(_,
     setPlaying(false);
   };
 
-  useImperativeHandle(ref, () => ({
-    start: () => {
-      void play();
+  const startWithAutoMute = async (): Promise<boolean> => {
+    const ok = await play();
+    if (ok) {
       clearAutoMute();
       autoMuteRef.current = window.setTimeout(fadeOutAndPause, AUTO_MUTE_MS);
+    }
+    return ok;
+  };
+
+  useImperativeHandle(ref, () => ({
+    start: () => {
+      void startWithAutoMute();
     },
   }));
+
+  useEffect(() => {
+    if (!autoStart) return;
+    let cancelled = false;
+    let started = false;
+    let inFlight = false;
+    const events = ["pointerdown", "touchend", "click", "keydown"] as const;
+
+    const cleanupListeners = () => {
+      events.forEach((ev) => window.removeEventListener(ev, onFirstGesture, true));
+    };
+
+    const attempt = async () => {
+      if (cancelled || started || inFlight || manualRef.current) {
+        if (started || manualRef.current) cleanupListeners();
+        return;
+      }
+      inFlight = true;
+      try {
+        const ok = await startWithAutoMute();
+        if (cancelled) return;
+        if (ok) {
+          started = true;
+          cleanupListeners();
+        }
+      } finally {
+        inFlight = false;
+      }
+    };
+
+    const onFirstGesture = (e: Event) => {
+      if (manualRef.current || started) {
+        cleanupListeners();
+        return;
+      }
+      if (e.target instanceof Node && buttonRef.current?.contains(e.target)) {
+        return;
+      }
+      void attempt();
+    };
+
+    const a = ensure();
+    a.preload = "auto";
+    a.load();
+    events.forEach((ev) => window.addEventListener(ev, onFirstGesture, { capture: true, passive: true }));
+    void attempt();
+
+    return () => {
+      cancelled = true;
+      cleanupListeners();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoStart]);
 
   useEffect(
     () => () => {
@@ -134,8 +201,13 @@ export const MusicPlayer = React.forwardRef<MusicHandle>(function MusicPlayer(_,
 
   return (
     <button
+      ref={buttonRef}
       type="button"
-      onClick={() => (playing ? pause() : void play())}
+      onClick={() => {
+        manualRef.current = true;
+        if (playing) pause();
+        else void play();
+      }}
       aria-pressed={playing}
       aria-label={playing ? "Pause music" : "Play music"}
       className="fixed right-4 top-4 z-50 flex h-12 w-12 items-center justify-center rounded-full bg-[#5c0914]/92 text-[#f2d27a] shadow-xl transition hover:scale-105 hover:bg-[#7c141f] active:scale-95"
