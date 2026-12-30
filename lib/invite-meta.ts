@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 
-export type InviteKind = "reception" | "wedding" | "patrika";
+export type InviteKind = "reception" | "wedding" | "patrika" | "ashirwad";
 export type InviteLang = "en" | "hi";
 
 export const inviteViewport: Viewport = {
@@ -13,12 +13,14 @@ const ROUTE: Record<InviteKind, string> = {
   reception: "/reception-invitation",
   wedding: "/wedding-invitation",
   patrika: "/patrika",
+  ashirwad: "/ashirwad-samaroh",
 };
 
 const IMAGE: Record<InviteKind, string> = {
   reception: "/invite/og-reception.jpg",
   wedding: "/invite/og-wedding.jpg",
   patrika: "/invite/og-wedding.jpg",
+  ashirwad: "/invite/og-reception.jpg",
 };
 
 const TEXT: Record<InviteKind, Record<InviteLang, { title: string; description: string; alt: string }>> = {
@@ -31,6 +33,20 @@ const TEXT: Record<InviteKind, Record<InviteLang, { title: string; description: 
     },
     hi: {
       title: "आदित्य संग प्रगति — आशीर्वाद समारोह निमंत्रण",
+      description:
+        "आदित्य संग प्रगति के आशीर्वाद समारोह एवं प्रीतिभोज में आप सादर आमंत्रित हैं — मंगलवार, 26 जनवरी 2027, श्री वल्लभ रिसोर्ट, नाथद्वारा।",
+      alt: "आदित्य संग प्रगति — आशीर्वाद समारोह, 26 जनवरी 2027",
+    },
+  },
+  ashirwad: {
+    en: {
+      title: "Aditya & Pragati — Ashirwad Samaroh",
+      description:
+        "You are warmly invited to bless Aditya & Pragati at their Ashirwad Samaroh & Preetibhoj (Reception & Dinner) on Tuesday, 26 January 2027 at Shree Vallabh Resort, Nathdwara.",
+      alt: "Aditya & Pragati — Ashirwad Samaroh, 26 January 2027",
+    },
+    hi: {
+      title: "आदित्य संग प्रगति — आशीर्वाद समारोह",
       description:
         "आदित्य संग प्रगति के आशीर्वाद समारोह एवं प्रीतिभोज में आप सादर आमंत्रित हैं — मंगलवार, 26 जनवरी 2027, श्री वल्लभ रिसोर्ट, नाथद्वारा।",
       alt: "आदित्य संग प्रगति — आशीर्वाद समारोह, 26 जनवरी 2027",
